@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.poFile org.eventb.core.poStamp="6">
+    <org.eventb.core.poPredicateSet name="ABSHYP" org.eventb.core.poStamp="6">
+        <org.eventb.core.poIdentifier name="LT" org.eventb.core.type="ℙ(LT)"/>
+        <org.eventb.core.poIdentifier name="LV" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.poIdentifier name="medium" org.eventb.core.type="LT"/>
+        <org.eventb.core.poIdentifier name="low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.poIdentifier name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+        <org.eventb.core.poIdentifier name="And" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        <org.eventb.core.poIdentifier name="Or" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        <org.eventb.core.poIdentifier name="medium_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.poIdentifier name="low" org.eventb.core.type="LT"/>
+        <org.eventb.core.poIdentifier name="VARIABLES" org.eventb.core.type="ℙ(ℤ×ℤ×LT)"/>
+        <org.eventb.core.poIdentifier name="high" org.eventb.core.type="LT"/>
+        <org.eventb.core.poIdentifier name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        <org.eventb.core.poIdentifier name="high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.poIdentifier name="LV1" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.poIdentifier name="LV2" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.poPredicate name="medium_mg" org.eventb.core.predicate="Q01=0 ‥ 100" org.eventb.core.source="/FIS/FIS_Context_0.buc|org.eventb.core.contextFile#FIS_Context_0|org.eventb.core.axiom#Q"/>
+        <org.eventb.core.poPredicate name="medium_mh" org.eventb.core.predicate="VARIABLES={x⦂ℤ×ℤ×LT·x∈ℤ × Q01 × LT ∣ x}" org.eventb.core.source="/FIS/FIS_Context_0.buc|org.eventb.core.contextFile#FIS_Context_0|org.eventb.core.axiom#S"/>
+        <org.eventb.core.poPredicate name="medium_mi" org.eventb.core.predicate="partition(LT,{low},{high},{medium})" org.eventb.core.source="/FIS/FIS_Context_0.buc|org.eventb.core.contextFile#FIS_Context_0|org.eventb.core.axiom#W"/>
+        <org.eventb.core.poPredicate name="medium_mj" org.eventb.core.predicate="MF={f⦂ℙ(ℤ×ℤ)·f∈ℤ → Q01 ∣ f}" org.eventb.core.source="/FIS/FIS_Context_0.buc|org.eventb.core.contextFile#FIS_Context_0|org.eventb.core.axiom#Y"/>
+        <org.eventb.core.poPredicate name="medium_mk" org.eventb.core.predicate="And∈{f⦂ℙ(ℤ×ℤ×ℤ)·f∈Q01 × Q01 → Q01 ∣ f}∧Or∈{f⦂ℙ(ℤ×ℤ×ℤ)·f∈Q01 × Q01 → Q01 ∣ f}" org.eventb.core.source="/FIS/FIS_Context_0.buc|org.eventb.core.contextFile#FIS_Context_0|org.eventb.core.axiom#\\"/>
+        <org.eventb.core.poPredicate name="medium_ml" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ,z⦂ℤ·x∈Q01∧y∈Q01∧z∈Q01⇒And(0 ↦ x)=0∧And(And(x ↦ y) ↦ z)=And(x ↦ And(y ↦ z))" org.eventb.core.source="/FIS/FIS_Context_0.buc|org.eventb.core.contextFile#FIS_Context_0|org.eventb.core.axiom#]"/>
+        <org.eventb.core.poPredicate name="medium_mm" org.eventb.core.predicate="LV1⊂LV∧LV2⊂LV" org.eventb.core.source="/FIS/FIS_Context_0.buc|org.eventb.core.contextFile#FIS_Context_0|org.eventb.core.axiom#c"/>
+        <org.eventb.core.poPredicate name="medium_mn" org.eventb.core.predicate="low_mf∈MF∧medium_mf∈MF∧high_mf∈MF" org.eventb.core.source="/FIS/FIS_Context_0.buc|org.eventb.core.contextFile#FIS_Context_0|org.eventb.core.axiom#h"/>
+        <org.eventb.core.poPredicate name="medium_mo" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ,z⦂ℤ·x∈Q01∧y∈Q01∧z∈Q01⇒Or(100 ↦ x)=100∧Or(Or(x ↦ y) ↦ z)=Or(x ↦ Or(y ↦ z))" org.eventb.core.source="/FIS/FIS_Context_0.buc|org.eventb.core.contextFile#FIS_Context_0|org.eventb.core.axiom#n"/>
+        <org.eventb.core.poIdentifier name="ssl_health" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="return_clarity" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="transparency" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="sm_presence" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="domain_auth" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="customer_service" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="identity_clarity" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="search" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="usability" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="credibility" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="header_impl" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="web_design" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="reputation" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="appearance" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="security" org.eventb.core.type="LV"/>
+        <org.eventb.core.poIdentifier name="performance" org.eventb.core.type="LV"/>
+        <org.eventb.core.poPredicate name="identity_claritz" org.eventb.core.predicate="partition(LV1,{security},{reputation},{web_design},{transparency})∧credibility∈LV" org.eventb.core.source="/FIS/FIS_Context_1.buc|org.eventb.core.contextFile#FIS_Context_1|org.eventb.core.axiom#,"/>
+        <org.eventb.core.poPredicate name="identity_clarit{" org.eventb.core.predicate="partition(LV2,{ssl_health},{header_impl},{customer_service},{return_clarity},{identity_clarity},{sm_presence},{domain_auth},{search},{performance},{usability},{appearance})" org.eventb.core.source="/FIS/FIS_Context_1.buc|org.eventb.core.contextFile#FIS_Context_1|org.eventb.core.axiom#0"/>
+        <org.eventb.core.poIdentifier name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+        <org.eventb.core.poIdentifier name="Prd" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ))"/>
+        <org.eventb.core.poIdentifier name="clip" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        <org.eventb.core.poIdentifier name="collect_rule_t" org.eventb.core.type="ℙ(ℙ(LT×ℤ)×LT×ℙ(LT×ℤ))"/>
+        <org.eventb.core.poIdentifier name="defuzzify" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℤ)"/>
+        <org.eventb.core.poIdentifier name="sum" org.eventb.core.type="ℙ(ℙ(ℤ)×ℤ)"/>
+        <org.eventb.core.poIdentifier name="Clip" org.eventb.core.type="ℙ(ℤ×ℙ(ℤ)×ℙ(ℤ))"/>
+        <org.eventb.core.poIdentifier name="aggregate" org.eventb.core.type="ℙ(ℙ(ℤ)×ℤ)"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poSequent name="axm1/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Axiom" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#ABSHYP"/>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒x ↦ y∈dom(And)∧And∈ℤ × ℤ ⇸ ℤ" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#("/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#("/>
+        <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poSelHintSnd="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#ABSHYP"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poSequent name="axm2/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Axiom" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_2"/>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒x ↦ y∈dom(Or)∧Or∈ℤ × ℤ ⇸ ℤ" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#)"/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#)"/>
+        <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poSelHintSnd="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_2"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poSequent name="axm4/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Axiom" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_4"/>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="clip∈Q01 × Q01 → Q01⇒(∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒x ↦ y∈dom(clip)∧clip∈ℤ × ℤ ⇸ ℤ∧((clip(x ↦ y)=x⇔x≥y)∨(x ↦ y∈dom(clip)∧clip∈ℤ × ℤ ⇸ ℤ)))" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#-"/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#-"/>
+        <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poSelHintSnd="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_4"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poSequent name="axm10/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Axiom" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_:"/>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀x⦂ℙ(ℤ),y⦂ℙ(ℤ)·x∈ℙ1(Q01)∧y∈ℙ1(Q01)⇒x ↦ y∈dom(Prd)∧Prd∈ℙ(ℤ) × ℙ(ℤ) ⇸ ℙ(ℤ)∧finite(x)∧finite(y)" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#;"/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#;"/>
+        <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poSelHintSnd="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_:"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poSequent name="axm11/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Axiom" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_;"/>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀xy⦂ℙ(ℤ)×ℙ(ℤ)·(prj1 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy)∈ℙ1(Q01)∧(prj2 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy)∈ℙ1(Q01)⇒finite((prj1 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy))∧finite((prj2 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy))" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#="/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#="/>
+        <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poSelHintSnd="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_;"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poSequent name="axm13/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Axiom" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_&gt;"/>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS∧t∈LT⇒x ↦ t∈dom(collect_rule_t)∧collect_rule_t∈ℙ(LT × ℤ) × LT ⇸ ℙ(LT × ℤ)" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#@"/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#@"/>
+        <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poSelHintSnd="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_&gt;"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poSequent name="axm15/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Axiom" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_@"/>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀x⦂ℙ(ℤ),y⦂ℙ(ℤ)·x∈ℙ1(Q01)∧y∈ℙ1(Q01)⇒y∈dom(sum)∧sum∈ℙ(ℤ) ⇸ ℤ∧(sum(y)&gt;0⇒x ↦ y∈dom(defuzzify)∧defuzzify∈ℙ(ℤ) × ℙ(ℤ) ⇸ ℤ∧x ↦ y∈dom(Prd)∧Prd∈ℙ(ℤ) × ℙ(ℤ) ⇸ ℙ(ℤ)∧Prd(x ↦ y)∈dom(sum)∧sum(y)≠0)∧((sum(y)&gt;0⇒defuzzify(x ↦ y)=sum(Prd(x ↦ y)) ÷ sum(y))∧sum(y)=0⇒x ↦ y∈dom(defuzzify)∧defuzzify∈ℙ(ℤ) × ℙ(ℤ) ⇸ ℤ∧x≠(∅ ⦂ ℙ(ℤ))∧(∃b⦂ℤ·∀x0⦂ℤ·x0∈x⇒b≥x0)∧(∃b⦂ℤ·∀x0⦂ℤ·x0∈x⇒b≤x0)∧2≠0)" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#B"/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#B"/>
+        <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poSelHintSnd="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_@"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poSequent name="axm17/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Axiom" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_B"/>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀x⦂ℙ(ℤ)·x∈dom(aggregate)⇒aggregate∈ℙ(ℤ) ⇸ ℤ∧x≠(∅ ⦂ ℙ(ℤ))∧(∃b⦂ℤ·∀x0⦂ℤ·x0∈x⇒b≥x0)" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#D"/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#D"/>
+        <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poSelHintSnd="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_B"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poPredicateSet name="HYPFIS_Context_2" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicate name="PRD0" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒(And(x ↦ y)=x⇔x≤y)" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#("/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="HYPFIS_Context_4" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_2" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicate name="PRD1" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒(Or(x ↦ y)=x⇔x≥y)" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#)"/>
+        <org.eventb.core.poPredicate name="PRD2" org.eventb.core.predicate="FIRING_STRENGTHS={r⦂ℙ(LT×ℤ)·r∈ℙ(LT × Q01) ∣ r}" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#+"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="HYPFIS_Context_:" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_4" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicate name="PRD3" org.eventb.core.predicate="clip∈Q01 × Q01 → Q01∧(∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒(clip(x ↦ y)=x⇔x≥y)∨(clip(x ↦ y)=y⇔y≥x))" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#-"/>
+        <org.eventb.core.poPredicate name="PRD4" org.eventb.core.predicate="aggregate∈ℙ1(Q01) → Q01" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#\/"/>
+        <org.eventb.core.poPredicate name="PRD5" org.eventb.core.predicate="defuzzify∈ℙ1(Q01) × ℙ1(Q01) → ℕ" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#1"/>
+        <org.eventb.core.poPredicate name="PRD6" org.eventb.core.predicate="sum∈ℙ1(ℕ)∪ℙ1(Q01) → ℕ" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#4"/>
+        <org.eventb.core.poPredicate name="PRD7" org.eventb.core.predicate="Prd∈ℙ1(Q01) × ℙ1(Q01) → ℙ1(ℕ)" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#6"/>
+        <org.eventb.core.poPredicate name="PRD8" org.eventb.core.predicate="Clip∈Q01 × ℙ1(Q01) → ℙ1(Q01)" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#:"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="HYPFIS_Context_;" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_:" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicate name="PRD9" org.eventb.core.predicate="∀x⦂ℙ(ℤ),y⦂ℙ(ℤ)·x∈ℙ1(Q01)∧y∈ℙ1(Q01)⇒(Prd(x ↦ y)∈ℙ1(ℕ)⇔card(x)=card(y))" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#;"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="HYPFIS_Context_&gt;" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_;" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicate name="PRD10" org.eventb.core.predicate="dom(defuzzify)={xy⦂ℙ(ℤ)×ℙ(ℤ)·(prj1 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy)∈ℙ1(Q01)∧(prj2 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy)∈ℙ1(Q01)∧card((prj1 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy))=card((prj2 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy)) ∣ xy}" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#="/>
+        <org.eventb.core.poPredicate name="PRD11" org.eventb.core.predicate="collect_rule_t∈FIRING_STRENGTHS × LT → FIRING_STRENGTHS" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#?"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="HYPFIS_Context_@" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_&gt;" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicate name="PRD12" org.eventb.core.predicate="∀x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS∧t∈LT⇒collect_rule_t(x ↦ t)=x ∖ {r⦂LT×ℤ·r∈x∧(prj1 ⦂ ℙ(LT×ℤ×LT))(r)≠t ∣ r}" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#@"/>
+        <org.eventb.core.poPredicate name="PRD13" org.eventb.core.predicate="dom(sum)={x⦂ℙ(ℤ)·x∈ℙ1(ℕ)∨x∈ℙ1(Q01) ∣ x}" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#A"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="HYPFIS_Context_B" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_@" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicate name="PRD14" org.eventb.core.predicate="∀x⦂ℙ(ℤ),y⦂ℙ(ℤ)·x∈ℙ1(Q01)∧y∈ℙ1(Q01)⇒(sum(y)&gt;0⇒defuzzify(x ↦ y)=sum(Prd(x ↦ y)) ÷ sum(y))∧(sum(y)=0⇒defuzzify(x ↦ y)=(max(x)+min(x)) ÷ 2)" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#B"/>
+        <org.eventb.core.poPredicate name="PRD15" org.eventb.core.predicate="dom(aggregate)={x⦂ℙ(ℤ)·x⊆Q01∧x≠(∅ ⦂ ℙ(ℤ)) ∣ x}" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#C"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="ALLHYP" org.eventb.core.parentSet="/FIS/FIS_Context_2.bpo|org.eventb.core.poFile#FIS_Context_2|org.eventb.core.poPredicateSet#HYPFIS_Context_B" org.eventb.core.poStamp="6">
+        <org.eventb.core.poPredicate name="PRD16" org.eventb.core.predicate="∀x⦂ℙ(ℤ)·x∈dom(aggregate)⇒aggregate(x)=max(x)" org.eventb.core.source="/FIS/FIS_Context_2.buc|org.eventb.core.contextFile#FIS_Context_2|org.eventb.core.axiom#D"/>
+    </org.eventb.core.poPredicateSet>
+</org.eventb.core.poFile>

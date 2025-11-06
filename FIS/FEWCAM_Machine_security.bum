@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.machineFile org.eventb.core.configuration="org.eventb.core.fwd" version="5">
+    <org.eventb.core.event name="'" org.eventb.core.comment="initialise all variables" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="INITIALISATION">
+        <org.eventb.core.action name="'" org.eventb.core.assignment="var_ssl_health≔(0↦0↦low)" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="var_header_impl≔(0↦0↦low)" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="TOTAL_RULES≔9" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="firing_strengths ≔ ∅" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec ≔ (0↦0↦low)" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="rs_low ≔ 0" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="rs_medium ≔ 0" org.eventb.core.label="act7"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="rs_high ≔ 0" org.eventb.core.label="act8"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="aggregated ≔ FALSE" org.eventb.core.label="act9"/>
+        <org.eventb.core.action name="0" org.eventb.core.assignment="all_rules_fired ≔ FALSE" org.eventb.core.label="act10"/>
+        <org.eventb.core.action name="1" org.eventb.core.assignment="strengths_low ≔ ∅" org.eventb.core.label="act11"/>
+        <org.eventb.core.action name="2" org.eventb.core.assignment="strengths_medium ≔ ∅" org.eventb.core.label="act12"/>
+        <org.eventb.core.action name="3" org.eventb.core.assignment="strengths_high ≔ ∅" org.eventb.core.label="act13"/>
+    </org.eventb.core.event>
+    <org.eventb.core.variable name="(" org.eventb.core.identifier="var_sec"/>
+    <org.eventb.core.seesContext name=")" org.eventb.core.target="FIS_Context_2"/>
+    <org.eventb.core.invariant name="-" org.eventb.core.comment="instances of linguistic variables are defined as (LV X Q01 X LT)" org.eventb.core.label="inv1" org.eventb.core.predicate="var_sec ∈ VARIABLES ∧&#10;var_header_impl ∈ VARIABLES ∧&#10;var_ssl_health ∈ VARIABLES"/>
+    <org.eventb.core.variable name="0" org.eventb.core.identifier="var_header_impl"/>
+    <org.eventb.core.event name="1" org.eventb.core.comment="execute first rule for this FIS" org.eventb.core.convergence="2" org.eventb.core.extended="false" org.eventb.core.label="fire_r1">
+        <org.eventb.core.parameter name="'" org.eventb.core.identifier="prm_ssl_health"/>
+        <org.eventb.core.parameter name="(" org.eventb.core.identifier="prm_header_impl"/>
+        <org.eventb.core.guard name=")" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_ssl_health) = low ∧ prj2(var_header_impl) = low"/>
+        <org.eventb.core.guard name="*" org.eventb.core.label="grd2" org.eventb.core.predicate="prm_ssl_health ∈ ℤ ∧ prm_header_impl ∈ ℤ"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔ 0↦prj2(prj1(var_sec))↦low" org.eventb.core.comment="security is low when ssl health and security headers implementations are low" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_ssl_health≔prm_ssl_health↦low_mf(prm_ssl_health)↦medium" org.eventb.core.comment="fuzzify ssl health value, ssl_health changes to medium to fire next event" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_header_impl≔prm_header_impl↦low_mf(prm_header_impl)↦low" org.eventb.core.comment="fuzzify security headers implementation is low" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {(prj2(var_sec)↦And(prj2(prj1(var_ssl_health))↦prj2(prj1(var_header_impl))))}" org.eventb.core.comment="calculate the rule strength" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.comment="decrease the variant" org.eventb.core.label="act5"/>
+        <org.eventb.core.guard name="0" org.eventb.core.label="grd3" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="4" org.eventb.core.comment="execute second rule for this FIS" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r2">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_ssl_health) = medium ∧ prj2(var_header_impl) = low"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔(prj1(var_sec)↦low)" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_ssl_health≔prj1(prj1(var_ssl_health))↦medium_mf( prj1(prj1(var_ssl_health )) )↦low" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_header_impl≔(prj1(prj1(var_header_impl))↦low_mf( prj1(prj1(var_header_impl)) )↦medium)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {(prj2(var_sec)↦And(prj2(prj1(var_ssl_health) )↦ prj2(prj1(var_header_impl))  ))}" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act5"/>
+        <org.eventb.core.guard name="0" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.variant name="5" org.eventb.core.comment="the total number of rule events to be fired, it should decrease to 0" org.eventb.core.expression="TOTAL_RULES" org.eventb.core.label="vrn1"/>
+    <org.eventb.core.variable name="6" org.eventb.core.identifier="TOTAL_RULES"/>
+    <org.eventb.core.invariant name="7" org.eventb.core.label="inv3" org.eventb.core.predicate="TOTAL_RULES ∈ ℕ"/>
+    <org.eventb.core.variable name="D" org.eventb.core.identifier="var_ssl_health"/>
+    <org.eventb.core.variable name="E" org.eventb.core.identifier="firing_strengths"/>
+    <org.eventb.core.invariant name="F" org.eventb.core.label="inv5" org.eventb.core.predicate="firing_strengths ∈  FIRING_STRENGTHS"/>
+    <org.eventb.core.event name="G" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r3">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_ssl_health) = low ∧ prj2(var_header_impl) = medium"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔(prj1(var_sec)↦low)" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_ssl_health≔(prj1(prj1(var_ssl_health))↦low_mf(prj1(prj1(var_ssl_health)))↦medium)" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_header_impl≔(prj1(prj1(var_header_impl))↦medium_mf(prj1(prj1(var_header_impl)))↦medium)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {(prj2(var_sec)↦And(prj2(prj1(var_ssl_health) )↦ prj2(prj1(var_header_impl))  ))}" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act5"/>
+        <org.eventb.core.guard name="0" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="H" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r4">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_ssl_health) = medium ∧ prj2(var_header_impl) = medium"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔(prj1(var_sec)↦medium)" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_ssl_health≔(prj1(prj1(var_ssl_health))↦medium_mf(prj1(prj1(var_ssl_health)))↦high)" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_header_impl≔(prj1(prj1(var_header_impl))↦medium_mf(prj1(prj1(var_header_impl)))↦medium)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {(prj2(var_sec)↦And(prj2(prj1(var_ssl_health) )↦ prj2(prj1(var_header_impl))  ))}" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act5"/>
+        <org.eventb.core.guard name="0" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="I" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r5">
+        <org.eventb.core.guard name=")" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_ssl_health) = high ∧ prj2(var_header_impl) = medium"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔(prj1(var_sec)↦medium)" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_ssl_health≔(prj1(prj1(var_ssl_health))↦high_mf(prj1(prj1(var_ssl_health)))↦medium)" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_header_impl≔(prj1(prj1(var_header_impl))↦medium_mf(prj1(prj1(var_header_impl)))↦high)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {(prj2(var_sec)↦And(prj2(prj1(var_ssl_health) )↦ prj2(prj1(var_header_impl))  ))}" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act5"/>
+        <org.eventb.core.guard name="0" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="J" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r6">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_ssl_health) = medium ∧ prj2(var_header_impl) = high"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔(prj1(var_sec)↦medium)" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_ssl_health≔(prj1(prj1(var_ssl_health))↦medium_mf(prj1(prj1(var_ssl_health)))↦high)" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_header_impl≔(prj1(prj1(var_header_impl))↦high_mf(prj1(prj1(var_header_impl)))↦low)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {(prj2(var_sec)↦And(prj2(prj1(var_ssl_health) )↦ prj2(prj1(var_header_impl))  ))}" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act5"/>
+        <org.eventb.core.guard name="0" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="K" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r7">
+        <org.eventb.core.guard name=")" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_ssl_health) = high ∧ prj2(var_header_impl) = low"/>
+        <org.eventb.core.guard name="*" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔(prj1(var_sec)↦medium)" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_ssl_health≔(prj1(prj1(var_ssl_health))↦high_mf(prj1(prj1(var_ssl_health)))↦low)" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_header_impl≔(prj1(prj1(var_header_impl))↦low_mf(prj1(prj1(var_header_impl)))↦high)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {(prj2(var_sec)↦And(prj2(prj1(var_ssl_health) )↦ prj2(prj1(var_header_impl))  ))}" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act5"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="L" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r8">
+        <org.eventb.core.guard name=")" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_ssl_health) = low ∧ prj2(var_header_impl) = high"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔(prj1(var_sec)↦low)" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_ssl_health≔(prj1(prj1(var_ssl_health))↦low_mf(prj1(prj1(var_ssl_health)))↦high)" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_header_impl≔(prj1(prj1(var_header_impl))↦high_mf(prj1(prj1(var_header_impl)))↦high)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {(prj2(var_sec)↦And(prj2(prj1(var_ssl_health) )↦ prj2(prj1(var_header_impl))  ))}" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act5"/>
+        <org.eventb.core.guard name="0" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="M" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r9">
+        <org.eventb.core.action name="'" org.eventb.core.assignment="var_sec≔(prj1(var_sec)↦high)" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="var_ssl_health≔(prj1(prj1(var_ssl_health))↦high_mf(prj1(prj1(var_ssl_health)))↦high)" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="var_header_impl≔(prj1(prj1(var_header_impl))↦high_mf(prj1(prj1(var_header_impl)))↦high)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {(prj2(var_sec)↦And(prj2(prj1(var_ssl_health) )↦ prj2(prj1(var_header_impl))  ))}" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act5"/>
+        <org.eventb.core.guard name="." org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_ssl_health) = high ∧ prj2(var_header_impl) = high"/>
+        <org.eventb.core.action name="0" org.eventb.core.assignment="all_rules_fired ≔ TRUE" org.eventb.core.comment="All rules are fired" org.eventb.core.label="act6"/>
+        <org.eventb.core.guard name="1" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="N" org.eventb.core.comment="aggregate the result of each fired rules" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="aggregate">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="all_rules_fired = TRUE ∧ firing_strengths = ∅ ∧ aggregated = FALSE"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="rs_low ≔ aggregate( strengths_low )" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="rs_medium ≔ aggregate( strengths_medium )" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="rs_high ≔ aggregate( strengths_high )" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="aggregated ≔ TRUE" org.eventb.core.comment="aggregation done" org.eventb.core.label="act4"/>
+        <org.eventb.core.guard name="," org.eventb.core.label="grd2" org.eventb.core.predicate="strengths_low ≠ ∅ ∧&#10;strengths_medium ≠ ∅ ∧&#10;strengths_high ≠ ∅"/>
+    </org.eventb.core.event>
+    <org.eventb.core.variable name="O" org.eventb.core.identifier="rs_low"/>
+    <org.eventb.core.variable name="P" org.eventb.core.identifier="rs_medium"/>
+    <org.eventb.core.variable name="Q" org.eventb.core.identifier="rs_high"/>
+    <org.eventb.core.invariant name="R" org.eventb.core.label="inv6" org.eventb.core.predicate="rs_low ∈ Q01 ∧ rs_medium ∈ Q01 ∧ rs_high ∈ Q01"/>
+    <org.eventb.core.event name="S" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="defuzzify">
+        <org.eventb.core.guard name="'" org.eventb.core.comment="avoid division by zero" org.eventb.core.label="grd1" org.eventb.core.predicate="aggregated = TRUE"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="var_sec ≔ (defuzzify(Q01↦ Clip(rs_low↦0‥33) ∪ Clip(rs_medium↦34‥66) ∪ Clip(rs_high↦67‥100 ))↦0↦prj2(var_sec))" org.eventb.core.label="act1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.variable name="T" org.eventb.core.identifier="all_rules_fired"/>
+    <org.eventb.core.variable name="U" org.eventb.core.identifier="aggregated"/>
+    <org.eventb.core.invariant name="V" org.eventb.core.label="inv7" org.eventb.core.predicate="all_rules_fired ∈ BOOL ∧ aggregated ∈ BOOL"/>
+    <org.eventb.core.invariant name="W" org.eventb.core.label="inv8" org.eventb.core.predicate="strengths_low ∈ ℙ(Q01) ∧&#10;strengths_medium ∈ ℙ(Q01) ∧&#10;strengths_high ∈ ℙ(Q01)"/>
+    <org.eventb.core.variable name="X" org.eventb.core.identifier="strengths_low"/>
+    <org.eventb.core.variable name="Y" org.eventb.core.identifier="strengths_medium"/>
+    <org.eventb.core.variable name="Z" org.eventb.core.identifier="strengths_high"/>
+    <org.eventb.core.invariant name="[" org.eventb.core.comment="all events are eventually fired" org.eventb.core.label="DELF" org.eventb.core.predicate="TOTAL_RULES ∈ ℕ ⇒ (prj2(var_ssl_health) = low ∧ prj2(var_header_impl) = low) ∨ (prj2(var_ssl_health) = medium ∧ prj2(var_header_impl) = low) ∨&#10;(prj2(var_ssl_health) = low ∧ prj2(var_header_impl) = medium) ∨ (prj2(var_ssl_health) = medium ∧ prj2(var_header_impl) = medium) ∨&#10;(prj2(var_ssl_health) = high ∧ prj2(var_header_impl) = medium) ∨ (prj2(var_ssl_health) = medium ∧ prj2(var_header_impl) = high) ∨&#10;(prj2(var_ssl_health) = high ∧ prj2(var_header_impl) = low) ∨ (prj2(var_ssl_health) = low ∧ prj2(var_header_impl) = high) ∨&#10;(prj2(var_ssl_health) = high ∧ prj2(var_header_impl) = high) ∨ &#10;( &#10;&#9;(all_rules_fired = TRUE ∧ firing_strengths = ∅ ∧ aggregated = FALSE) ∧ (strengths_low ≠ ∅ ∧&#10;strengths_medium ≠ ∅ ∧&#10;strengths_high ≠ ∅)&#10;)&#10;&#10; ∨ (aggregated = TRUE) ∨ (&#10;all_rules_fired = TRUE ∧ firing_strengths ≠ ∅ ∧ collect_rule_t(firing_strengths↦low) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦medium) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦high) ≠ ∅)&#10;"/>
+    <org.eventb.core.event name="\" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="collect_strengths">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="all_rules_fired&#9; = TRUE ∧ firing_strengths ≠ ∅"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="strengths_low ≔ {prj2(x) ∣ x ∈  collect_rule_t(firing_strengths↦low)}" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="strengths_medium ≔ {prj2(x) ∣ x ∈  collect_rule_t(firing_strengths↦medium)}" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="strengths_high ≔ {prj2(x) ∣ x ∈  collect_rule_t(firing_strengths↦high)}" org.eventb.core.label="act3"/>
+        <org.eventb.core.guard name="+" org.eventb.core.label="grd2" org.eventb.core.predicate="collect_rule_t(firing_strengths↦low) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦medium) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦high) ≠ ∅"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="firing_strengths ≔ ∅" org.eventb.core.label="act4"/>
+    </org.eventb.core.event>
+</org.eventb.core.machineFile>

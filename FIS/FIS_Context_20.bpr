@@ -1,0 +1,1121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.prFile version="1">
+    <org.eventb.core.prProof name="axm4/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3" org.eventb.core.prSets="LT,LV">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="Partition rewrites in hyp (partition(LT,{low},{high},{medium}))" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p5,p6,p7,p8"/>
+                <org.eventb.core.prHypAction name="SELECT1" org.eventb.core.prHyps="p5,p6,p7,p8"/>
+                <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="Partition rewrites in hyp (partition(LV1,{security},{reputation},{web_design},{transparency}))" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p2" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p9,p10"/>
+                        <org.eventb.core.prHypAction name="SELECT1" org.eventb.core.prHyps="p9,p10"/>
+                        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="Partition rewrites in hyp (partition(LV2,{ssl_health},{header_impl},{customer_service},{return_clarity},{identity_clarity},{sm_presence},{domain_auth},{search},{performance},{usability},{appearance}))" org.eventb.core.prHyps="">
+                            <org.eventb.core.prAnte name="'">
+                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p3" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21,p22,p23,p24,p25,p26,p27,p28,p29,p30,p31,p32,p33,p34,p35,p36,p37,p38,p39,p40,p41,p42,p43,p44,p45,p46,p47,p48,p49,p50,p51,p52,p53,p54,p55,p56,p57,p58,p59,p60,p61,p62,p63,p64,p65,p66"/>
+                                <org.eventb.core.prHypAction name="SELECT1" org.eventb.core.prHyps="p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21,p22,p23,p24,p25,p26,p27,p28,p29,p30,p31,p32,p33,p34,p35,p36,p37,p38,p39,p40,p41,p42,p43,p44,p45,p46,p47,p48,p49,p50,p51,p52,p53,p54,p55,p56,p57,p58,p59,p60,p61,p62,p63,p64,p65,p66"/>
+                                <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="Partition rewrites in hyp (partition(LT,{low},{high},{medium},{very_high},{very_low}))" org.eventb.core.prHyps="">
+                                    <org.eventb.core.prAnte name="'">
+                                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p67" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p68,p6,p7,p69,p70,p8,p71,p72,p73,p74,p75"/>
+                                        <org.eventb.core.prHypAction name="SELECT1" org.eventb.core.prHyps="p68,p6,p7,p69,p70,p8,p71,p72,p73,p74,p75"/>
+                                        <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+                                            <org.eventb.core.prAnte name="'">
+                                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p76" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p77"/>
+                                                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p78" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p79"/>
+                                                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p80" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p81,p82"/>
+                                                <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p83" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p84,p85"/>
+                                                <org.eventb.core.prHypAction name="REWRITE4" org.eventb.core.prHidden="p1" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p86,p87"/>
+                                                <org.eventb.core.prHypAction name="REWRITE5" org.eventb.core.prHidden="p88" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p89,p90,p91"/>
+                                                <org.eventb.core.prHypAction name="REWRITE6" org.eventb.core.prHidden="p92" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p93"/>
+                                                <org.eventb.core.prHypAction name="REWRITE7" org.eventb.core.prHidden="p94" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p95,p96"/>
+                                                <org.eventb.core.prHypAction name="REWRITE8" org.eventb.core.prHidden="p97" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p98"/>
+                                                <org.eventb.core.prHypAction name="REWRITE9" org.eventb.core.prHidden="p99" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p100,p101,p102,p103,p104"/>
+                                                <org.eventb.core.prHypAction name="REWRITE10" org.eventb.core.prHidden="p105" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p106,p107"/>
+                                                <org.eventb.core.prHypAction name="REWRITE11" org.eventb.core.prHidden="p9" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p108,p109,p110,p111,p112,p113,p114"/>
+                                                <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="generalized MP" org.eventb.core.prHyps="">
+                                                    <org.eventb.core.prAnte name="'">
+                                                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p115" org.eventb.core.prHyps="p86" org.eventb.core.prInfHyps="p116"/>
+                                                        <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+                                                            <org.eventb.core.prAnte name="'">
+                                                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p116" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p117"/>
+                                                                <org.eventb.core.prRule name="r3" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
+                                                                    <org.eventb.core.prAnte name="'">
+                                                                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p118" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p119"/>
+                                                                        <org.eventb.core.prHypAction name="HIDE1" org.eventb.core.prHyps="p10"/>
+                                                                        <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p84" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p120"/>
+                                                                        <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p85" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p121"/>
+                                                                        <org.eventb.core.prHypAction name="HIDE4" org.eventb.core.prHyps="p106"/>
+                                                                        <org.eventb.core.prHypAction name="HIDE5" org.eventb.core.prHyps="p107"/>
+                                                                        <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+                                                                            <org.eventb.core.prAnte name="'">
+                                                                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p119" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p122"/>
+                                                                                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p120" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p123"/>
+                                                                                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p121" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p124"/>
+                                                                                <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="∧ goal" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="">
+                                                                                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p125">
+                                                                                        <org.eventb.core.prRule name="r5" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}" org.eventb.core.prHyps="p11">
+                                                                                            <org.eventb.core.prAnte name="'">
+                                                                                                <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p11"/>
+                                                                                                <org.eventb.core.prRule name="r5" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV1={security,reputation,web_design,transparency}" org.eventb.core.prHyps="p108">
+                                                                                                    <org.eventb.core.prAnte name="'">
+                                                                                                        <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p108"/>
+                                                                                                        <org.eventb.core.prRule name="r6" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="total function dom substitution in goal" org.eventb.core.prGoal="p125" org.eventb.core.prHyps="p86">
+                                                                                                            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p10">
+                                                                                                                <org.eventb.core.prRule name="r3" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prGoal="p10" org.eventb.core.prHyps="">
+                                                                                                                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p126">
+                                                                                                                        <org.eventb.core.prRule name="r7" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p126" org.eventb.core.prHyps=""/>
+                                                                                                                    </org.eventb.core.prAnte>
+                                                                                                                </org.eventb.core.prRule>
+                                                                                                            </org.eventb.core.prAnte>
+                                                                                                            <org.eventb.core.prString name=".pos" org.eventb.core.prSValue="1"/>
+                                                                                                            <org.eventb.core.prExprRef name=".subst" org.eventb.core.prRef="e0"/>
+                                                                                                        </org.eventb.core.prRule>
+                                                                                                    </org.eventb.core.prAnte>
+                                                                                                </org.eventb.core.prRule>
+                                                                                            </org.eventb.core.prAnte>
+                                                                                        </org.eventb.core.prRule>
+                                                                                    </org.eventb.core.prAnte>
+                                                                                    <org.eventb.core.prAnte name="(" org.eventb.core.prGoal="p127">
+                                                                                        <org.eventb.core.prRule name="r8" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="functional goal" org.eventb.core.prGoal="p127" org.eventb.core.prHyps="p86"/>
+                                                                                    </org.eventb.core.prAnte>
+                                                                                </org.eventb.core.prRule>
+                                                                            </org.eventb.core.prAnte>
+                                                                        </org.eventb.core.prRule>
+                                                                    </org.eventb.core.prAnte>
+                                                                </org.eventb.core.prRule>
+                                                            </org.eventb.core.prAnte>
+                                                        </org.eventb.core.prRule>
+                                                    </org.eventb.core.prAnte>
+                                                </org.eventb.core.prRule>
+                                            </org.eventb.core.prAnte>
+                                        </org.eventb.core.prRule>
+                                    </org.eventb.core.prAnte>
+                                    <org.eventb.core.prString name=".pos" org.eventb.core.prSValue=""/>
+                                </org.eventb.core.prRule>
+                            </org.eventb.core.prAnte>
+                            <org.eventb.core.prString name=".pos" org.eventb.core.prSValue=""/>
+                        </org.eventb.core.prRule>
+                    </org.eventb.core.prAnte>
+                    <org.eventb.core.prString name=".pos" org.eventb.core.prSValue="0"/>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+            <org.eventb.core.prString name=".pos" org.eventb.core.prSValue=""/>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="LV1" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.prIdent name="LV2" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.prIdent name="appearance" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="credibility" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="customer_service" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="domain_auth" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="header_impl" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="identity_clarity" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="lt_X" org.eventb.core.type="ℙ(LV×ℙ(LT))"/>
+        <org.eventb.core.prIdent name="performance" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="reputation" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="return_clarity" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="search" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="security" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="sm_presence" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="ssl_health" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="transparency" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="usability" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="web_design" org.eventb.core.type="LV"/>
+        <org.eventb.core.prPred name="p95" org.eventb.core.predicate="clip∈Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="clip" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p116" org.eventb.core.predicate="⊤⇒finite(ran(lt_X))"/>
+        <org.eventb.core.prPred name="p123" org.eventb.core.predicate="¬LV1=LV"/>
+        <org.eventb.core.prPred name="p45" org.eventb.core.predicate="¬return_clarity=appearance"/>
+        <org.eventb.core.prPred name="p50" org.eventb.core.predicate="¬identity_clarity=usability"/>
+        <org.eventb.core.prPred name="p61" org.eventb.core.predicate="¬search=performance"/>
+        <org.eventb.core.prPred name="p105" org.eventb.core.predicate="very_high∈LT∧very_low∈LT">
+            <org.eventb.core.prIdent name="very_high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_low" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p33" org.eventb.core.predicate="¬customer_service=sm_presence"/>
+        <org.eventb.core.prPred name="p43" org.eventb.core.predicate="¬return_clarity=performance"/>
+        <org.eventb.core.prPred name="p94" org.eventb.core.predicate="clip∈Q01 × Q01 → Q01∧(∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒(clip(x ↦ y)=x⇔x≥y)∨(clip(x ↦ y)=y⇔y≥x))">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="clip" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p25" org.eventb.core.predicate="¬header_impl=sm_presence"/>
+        <org.eventb.core.prPred name="p112" org.eventb.core.predicate="¬reputation=web_design"/>
+        <org.eventb.core.prPred name="p119" org.eventb.core.predicate="∀x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS∧⊤⇒aggregate(x ↦ t)=max({rs⦂LT×ℤ·rs∈x∧(prj1 ⦂ ℙ(LT×ℤ×LT))(rs)=t ∣ (prj2 ⦂ ℙ(LT×ℤ×ℤ))(rs)})">
+            <org.eventb.core.prIdent name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+            <org.eventb.core.prIdent name="aggregate" org.eventb.core.type="ℙ(ℙ(LT×ℤ)×LT×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p63" org.eventb.core.predicate="¬search=appearance"/>
+        <org.eventb.core.prPred name="p55" org.eventb.core.predicate="¬sm_presence=usability"/>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="¬ssl_health=return_clarity"/>
+        <org.eventb.core.prPred name="p42" org.eventb.core.predicate="¬return_clarity=search"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="¬ssl_health=header_impl"/>
+        <org.eventb.core.prPred name="p74" org.eventb.core.predicate="¬medium=very_low">
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_low" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p125" org.eventb.core.predicate="credibility∈dom(lt_X)"/>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="credibility∈dom(lt_X)∧lt_X∈LV ⇸ ℙ(LT)"/>
+        <org.eventb.core.prPred name="p111" org.eventb.core.predicate="¬security=transparency"/>
+        <org.eventb.core.prPred name="p83" org.eventb.core.predicate="LV1⊂LV∧LV2⊂LV"/>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="¬low=high">
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p109" org.eventb.core.predicate="¬security=reputation"/>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="partition(LV1,{security},{reputation},{web_design},{transparency})∧credibility∈LV"/>
+        <org.eventb.core.prPred name="p67" org.eventb.core.predicate="partition(LT,{low},{high},{medium},{very_high},{very_low})">
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_low" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p70" org.eventb.core.predicate="¬low=very_low">
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_low" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p118" org.eventb.core.predicate="∀x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS∧t∈LT⇒aggregate(x ↦ t)=max({rs⦂LT×ℤ·rs∈x∧(prj1 ⦂ ℙ(LT×ℤ×LT))(rs)=t ∣ (prj2 ⦂ ℙ(LT×ℤ×ℤ))(rs)})">
+            <org.eventb.core.prIdent name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+            <org.eventb.core.prIdent name="aggregate" org.eventb.core.type="ℙ(ℙ(LT×ℤ)×LT×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="lt_X∈LV → ℙ1(LT)∧card(ran(lt_X))≥2"/>
+        <org.eventb.core.prPred name="p64" org.eventb.core.predicate="¬performance=usability"/>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="¬ssl_health=sm_presence"/>
+        <org.eventb.core.prPred name="p113" org.eventb.core.predicate="¬reputation=transparency"/>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="partition(LT,{low},{high},{medium})">
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p90" org.eventb.core.predicate="medium_mf∈MF">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="medium_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p62" org.eventb.core.predicate="¬search=usability"/>
+        <org.eventb.core.prPred name="p66" org.eventb.core.predicate="¬usability=appearance"/>
+        <org.eventb.core.prPred name="p77" org.eventb.core.predicate="VARIABLES=Q01 × LT">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="VARIABLES" org.eventb.core.type="ℙ(ℤ×LT)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p126" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p32" org.eventb.core.predicate="¬customer_service=identity_clarity"/>
+        <org.eventb.core.prPred name="p99" org.eventb.core.predicate="cred_very_low_mf∈MF∧cred_low_mf∈MF∧cred_medium_mf∈MF∧cred_high_mf∈MF∧cred_very_high_mf∈MF">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="cred_high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="cred_low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="cred_medium_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="cred_very_high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="cred_very_low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p107" org.eventb.core.predicate="very_low∈LT">
+            <org.eventb.core.prIdent name="very_low" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p41" org.eventb.core.predicate="¬return_clarity=domain_auth"/>
+        <org.eventb.core.prPred name="p69" org.eventb.core.predicate="¬low=very_high">
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_high" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p81" org.eventb.core.predicate="And∈Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="And" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p28" org.eventb.core.predicate="¬header_impl=performance"/>
+        <org.eventb.core.prPred name="p37" org.eventb.core.predicate="¬customer_service=usability"/>
+        <org.eventb.core.prPred name="p68" org.eventb.core.predicate="LT={low,high,medium,very_high,very_low}">
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_low" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p73" org.eventb.core.predicate="¬medium=very_high">
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_high" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p46" org.eventb.core.predicate="¬identity_clarity=sm_presence"/>
+        <org.eventb.core.prPred name="p71" org.eventb.core.predicate="¬high=very_high">
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_high" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p91" org.eventb.core.predicate="high_mf∈MF">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p101" org.eventb.core.predicate="cred_low_mf∈MF">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="cred_low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p20" org.eventb.core.predicate="¬ssl_health=usability"/>
+        <org.eventb.core.prPred name="p57" org.eventb.core.predicate="¬domain_auth=search"/>
+        <org.eventb.core.prPred name="p75" org.eventb.core.predicate="¬very_high=very_low">
+            <org.eventb.core.prIdent name="very_high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_low" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p115" org.eventb.core.predicate="lt_X∈LV → ℙ1(LT)⇒finite(ran(lt_X))"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="¬high=medium">
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p30" org.eventb.core.predicate="¬header_impl=appearance"/>
+        <org.eventb.core.prPred name="p38" org.eventb.core.predicate="¬customer_service=appearance"/>
+        <org.eventb.core.prPred name="p58" org.eventb.core.predicate="¬domain_auth=performance"/>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="credibility∈LV"/>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="¬ssl_health=identity_clarity"/>
+        <org.eventb.core.prPred name="p60" org.eventb.core.predicate="¬domain_auth=appearance"/>
+        <org.eventb.core.prPred name="p82" org.eventb.core.predicate="Or∈Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="Or" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p23" org.eventb.core.predicate="¬header_impl=return_clarity"/>
+        <org.eventb.core.prPred name="p80" org.eventb.core.predicate="And∈{f⦂ℙ(ℤ×ℤ×ℤ)·f∈Q01 × Q01 → Q01 ∣ f}∧Or∈{f⦂ℙ(ℤ×ℤ×ℤ)·f∈Q01 × Q01 → Q01 ∣ f}">
+            <org.eventb.core.prIdent name="And" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="Or" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p84" org.eventb.core.predicate="LV1⊂LV"/>
+        <org.eventb.core.prPred name="p27" org.eventb.core.predicate="¬header_impl=search"/>
+        <org.eventb.core.prPred name="p104" org.eventb.core.predicate="cred_very_high_mf∈MF">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="cred_very_high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}"/>
+        <org.eventb.core.prPred name="p22" org.eventb.core.predicate="¬header_impl=customer_service"/>
+        <org.eventb.core.prPred name="p96" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒(clip(x ↦ y)=x⇔x≥y)∨(clip(x ↦ y)=y⇔y≥x)">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="clip" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p108" org.eventb.core.predicate="LV1={security,reputation,web_design,transparency}"/>
+        <org.eventb.core.prPred name="p26" org.eventb.core.predicate="¬header_impl=domain_auth"/>
+        <org.eventb.core.prPred name="p120" org.eventb.core.predicate="LV1≠LV"/>
+        <org.eventb.core.prPred name="p53" org.eventb.core.predicate="¬sm_presence=search"/>
+        <org.eventb.core.prPred name="p88" org.eventb.core.predicate="low_mf∈MF∧medium_mf∈MF∧high_mf∈MF">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="medium_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p106" org.eventb.core.predicate="very_high∈LT">
+            <org.eventb.core.prIdent name="very_high" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p34" org.eventb.core.predicate="¬customer_service=domain_auth"/>
+        <org.eventb.core.prPred name="p114" org.eventb.core.predicate="¬web_design=transparency"/>
+        <org.eventb.core.prPred name="p127" org.eventb.core.predicate="lt_X∈LV ⇸ ℙ(LT)"/>
+        <org.eventb.core.prPred name="p44" org.eventb.core.predicate="¬return_clarity=usability"/>
+        <org.eventb.core.prPred name="p51" org.eventb.core.predicate="¬identity_clarity=appearance"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="partition(LV2,{ssl_health},{header_impl},{customer_service},{return_clarity},{identity_clarity},{sm_presence},{domain_auth},{search},{performance},{usability},{appearance})"/>
+        <org.eventb.core.prPred name="p31" org.eventb.core.predicate="¬customer_service=return_clarity"/>
+        <org.eventb.core.prPred name="p54" org.eventb.core.predicate="¬sm_presence=performance"/>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="¬ssl_health=domain_auth"/>
+        <org.eventb.core.prPred name="p65" org.eventb.core.predicate="¬performance=appearance"/>
+        <org.eventb.core.prPred name="p102" org.eventb.core.predicate="cred_medium_mf∈MF">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="cred_medium_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p103" org.eventb.core.predicate="cred_high_mf∈MF">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="cred_high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p89" org.eventb.core.predicate="low_mf∈MF">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p98" org.eventb.core.predicate="∀x⦂ℙ(ℤ),y⦂ℙ(ℤ)·x∈ℙ1(Q01)∧y∈ℙ1(Q01)⇒(defuzzify(x ↦ y)=sum(Prd(x ↦ y)) ÷ sum(y)⇔¬sum(y)=0)">
+            <org.eventb.core.prIdent name="Prd" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="defuzzify" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℤ)"/>
+            <org.eventb.core.prIdent name="sum" org.eventb.core.type="ℙ(ℙ(ℤ)×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p48" org.eventb.core.predicate="¬identity_clarity=search"/>
+        <org.eventb.core.prPred name="p56" org.eventb.core.predicate="¬sm_presence=appearance"/>
+        <org.eventb.core.prPred name="p93" org.eventb.core.predicate="FIRING_STRENGTHS=ℙ1(LT × Q01)">
+            <org.eventb.core.prIdent name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p110" org.eventb.core.predicate="¬security=web_design"/>
+        <org.eventb.core.prPred name="p19" org.eventb.core.predicate="¬ssl_health=performance"/>
+        <org.eventb.core.prPred name="p97" org.eventb.core.predicate="∀x⦂ℙ(ℤ),y⦂ℙ(ℤ)·x∈ℙ1(Q01)∧y∈ℙ1(Q01)⇒(defuzzify(x ↦ y)=sum(Prd(x ↦ y)) ÷ sum(y)⇔sum(y)≠0)">
+            <org.eventb.core.prIdent name="Prd" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="defuzzify" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℤ)"/>
+            <org.eventb.core.prIdent name="sum" org.eventb.core.type="ℙ(ℙ(ℤ)×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p47" org.eventb.core.predicate="¬identity_clarity=domain_auth"/>
+        <org.eventb.core.prPred name="p59" org.eventb.core.predicate="¬domain_auth=usability"/>
+        <org.eventb.core.prPred name="p72" org.eventb.core.predicate="¬high=very_low">
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="very_low" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p124" org.eventb.core.predicate="¬LV2=LV"/>
+        <org.eventb.core.prPred name="p78" org.eventb.core.predicate="MF={f⦂ℙ(ℤ×ℤ)·f∈ℤ → Q01 ∣ f}">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p92" org.eventb.core.predicate="FIRING_STRENGTHS={r⦂ℙ(LT×ℤ)·r∈ℙ1(LT × Q01) ∣ r}">
+            <org.eventb.core.prIdent name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p21" org.eventb.core.predicate="¬ssl_health=appearance"/>
+        <org.eventb.core.prPred name="p18" org.eventb.core.predicate="¬ssl_health=search"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="LT={low,high,medium}">
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p100" org.eventb.core.predicate="cred_very_low_mf∈MF">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="cred_very_low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p49" org.eventb.core.predicate="¬identity_clarity=performance"/>
+        <org.eventb.core.prPred name="p117" org.eventb.core.predicate="finite(ran(lt_X))"/>
+        <org.eventb.core.prPred name="p87" org.eventb.core.predicate="card(ran(lt_X))≥2"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="LV1={security,reputation,web_design,transparency}∧¬security=reputation∧¬security=web_design∧¬security=transparency∧¬reputation=web_design∧¬reputation=transparency∧¬web_design=transparency"/>
+        <org.eventb.core.prPred name="p122" org.eventb.core.predicate="∀x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS⇒aggregate(x ↦ t)=max({rs⦂LT×ℤ·rs∈x∧(prj1 ⦂ ℙ(LT×ℤ×LT))(rs)=t ∣ (prj2 ⦂ ℙ(LT×ℤ×ℤ))(rs)})">
+            <org.eventb.core.prIdent name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+            <org.eventb.core.prIdent name="aggregate" org.eventb.core.type="ℙ(ℙ(LT×ℤ)×LT×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p24" org.eventb.core.predicate="¬header_impl=identity_clarity"/>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="¬ssl_health=customer_service"/>
+        <org.eventb.core.prPred name="p35" org.eventb.core.predicate="¬customer_service=search"/>
+        <org.eventb.core.prPred name="p85" org.eventb.core.predicate="LV2⊂LV"/>
+        <org.eventb.core.prPred name="p86" org.eventb.core.predicate="lt_X∈LV → ℙ1(LT)"/>
+        <org.eventb.core.prPred name="p39" org.eventb.core.predicate="¬return_clarity=identity_clarity"/>
+        <org.eventb.core.prPred name="p29" org.eventb.core.predicate="¬header_impl=usability"/>
+        <org.eventb.core.prPred name="p36" org.eventb.core.predicate="¬customer_service=performance"/>
+        <org.eventb.core.prPred name="p40" org.eventb.core.predicate="¬return_clarity=sm_presence"/>
+        <org.eventb.core.prPred name="p121" org.eventb.core.predicate="LV2≠LV"/>
+        <org.eventb.core.prPred name="p76" org.eventb.core.predicate="VARIABLES={x⦂ℤ×LT·x∈Q01 × LT ∣ x}">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="VARIABLES" org.eventb.core.type="ℙ(ℤ×LT)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p79" org.eventb.core.predicate="MF=ℤ → Q01">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="¬low=medium">
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p52" org.eventb.core.predicate="¬sm_presence=domain_auth"/>
+        <org.eventb.core.prExpr name="e0" org.eventb.core.expression="LV"/>
+        <org.eventb.core.prReas name="r3" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL4"/>
+        <org.eventb.core.prReas name="r8" org.eventb.core.prRID="org.eventb.core.seqprover.isFunGoal"/>
+        <org.eventb.core.prReas name="r5" org.eventb.core.prRID="org.eventb.core.seqprover.eqL2:1"/>
+        <org.eventb.core.prReas name="r4" org.eventb.core.prRID="org.eventb.core.seqprover.conj:0"/>
+        <org.eventb.core.prReas name="r6" org.eventb.core.prRID="org.eventb.core.seqprover.totalDom:2"/>
+        <org.eventb.core.prReas name="r7" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.partitionRewrites"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL5:0"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="axm1/THM" org.eventb.core.confidence="0" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2" org.eventb.core.prSets="LV">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="Partition rewrites in hyp (partition(LT,{low},{high},{medium}))" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p3" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p4,p5,p6,p7"/>
+                <org.eventb.core.prHypAction name="SELECT1" org.eventb.core.prHyps="p4,p5,p6,p7"/>
+                <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="Partition rewrites in hyp (partition(LV1,{security},{reputation},{web_design},{transparency}))" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p1" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p8,p9"/>
+                        <org.eventb.core.prHypAction name="SELECT1" org.eventb.core.prHyps="p8,p9"/>
+                        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="Partition rewrites in hyp (partition(LV2,{ssl_health},{header_impl},{customer_service},{return_clarity},{identity_clarity},{sm_presence},{domain_auth},{search},{performance},{usability},{appearance}))" org.eventb.core.prHyps="">
+                            <org.eventb.core.prAnte name="'">
+                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p2" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21,p22,p23,p24,p25,p26,p27,p28,p29,p30,p31,p32,p33,p34,p35,p36,p37,p38,p39,p40,p41,p42,p43,p44,p45,p46,p47,p48,p49,p50,p51,p52,p53,p54,p55,p56,p57,p58,p59,p60,p61,p62,p63,p64,p65"/>
+                                <org.eventb.core.prHypAction name="SELECT1" org.eventb.core.prHyps="p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21,p22,p23,p24,p25,p26,p27,p28,p29,p30,p31,p32,p33,p34,p35,p36,p37,p38,p39,p40,p41,p42,p43,p44,p45,p46,p47,p48,p49,p50,p51,p52,p53,p54,p55,p56,p57,p58,p59,p60,p61,p62,p63,p64,p65"/>
+                                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+                                    <org.eventb.core.prAnte name="'">
+                                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p66" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p67"/>
+                                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p68" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p69"/>
+                                        <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p70" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p71,p72"/>
+                                        <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p73" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p74,p75"/>
+                                        <org.eventb.core.prHypAction name="REWRITE4" org.eventb.core.prHidden="p76" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p77,p78,p79"/>
+                                        <org.eventb.core.prHypAction name="REWRITE5" org.eventb.core.prHidden="p80" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p81"/>
+                                        <org.eventb.core.prHypAction name="REWRITE6" org.eventb.core.prHidden="p82" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p83,p84"/>
+                                        <org.eventb.core.prHypAction name="REWRITE7" org.eventb.core.prHidden="p85" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p86"/>
+                                        <org.eventb.core.prHypAction name="REWRITE8" org.eventb.core.prHidden="p8" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p87,p88,p89,p90,p91,p92,p93"/>
+                                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
+                                            <org.eventb.core.prAnte name="'">
+                                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p94" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p95"/>
+                                                <org.eventb.core.prHypAction name="HIDE1" org.eventb.core.prHyps="p9"/>
+                                                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p74" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p96"/>
+                                                <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p75" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p97"/>
+                                                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+                                                    <org.eventb.core.prAnte name="'">
+                                                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p95" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p98"/>
+                                                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p96" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p99"/>
+                                                        <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p97" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p100"/>
+                                                        <org.eventb.core.prRule name="r3" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="∧ goal" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="">
+                                                            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p101">
+                                                                <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}" org.eventb.core.prHyps="p10">
+                                                                    <org.eventb.core.prAnte name="'">
+                                                                        <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p10"/>
+                                                                        <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV1={security,reputation,web_design,transparency}" org.eventb.core.prHyps="p87">
+                                                                            <org.eventb.core.prAnte name="'">
+                                                                                <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p87"/>
+                                                                            </org.eventb.core.prAnte>
+                                                                        </org.eventb.core.prRule>
+                                                                    </org.eventb.core.prAnte>
+                                                                </org.eventb.core.prRule>
+                                                            </org.eventb.core.prAnte>
+                                                            <org.eventb.core.prAnte name="(" org.eventb.core.prGoal="p102">
+                                                                <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}" org.eventb.core.prHyps="p10">
+                                                                    <org.eventb.core.prAnte name="'">
+                                                                        <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p10"/>
+                                                                        <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV1={security,reputation,web_design,transparency}" org.eventb.core.prHyps="p87">
+                                                                            <org.eventb.core.prAnte name="'">
+                                                                                <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p87"/>
+                                                                            </org.eventb.core.prAnte>
+                                                                        </org.eventb.core.prRule>
+                                                                    </org.eventb.core.prAnte>
+                                                                </org.eventb.core.prRule>
+                                                            </org.eventb.core.prAnte>
+                                                            <org.eventb.core.prAnte name=")" org.eventb.core.prGoal="p103">
+                                                                <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}" org.eventb.core.prHyps="p10">
+                                                                    <org.eventb.core.prAnte name="'">
+                                                                        <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p10"/>
+                                                                        <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV1={security,reputation,web_design,transparency}" org.eventb.core.prHyps="p87">
+                                                                            <org.eventb.core.prAnte name="'">
+                                                                                <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p87"/>
+                                                                            </org.eventb.core.prAnte>
+                                                                        </org.eventb.core.prRule>
+                                                                    </org.eventb.core.prAnte>
+                                                                </org.eventb.core.prRule>
+                                                            </org.eventb.core.prAnte>
+                                                            <org.eventb.core.prAnte name="*" org.eventb.core.prGoal="p104">
+                                                                <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}" org.eventb.core.prHyps="p10">
+                                                                    <org.eventb.core.prAnte name="'">
+                                                                        <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p10"/>
+                                                                        <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV1={security,reputation,web_design,transparency}" org.eventb.core.prHyps="p87">
+                                                                            <org.eventb.core.prAnte name="'">
+                                                                                <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p87"/>
+                                                                            </org.eventb.core.prAnte>
+                                                                        </org.eventb.core.prRule>
+                                                                    </org.eventb.core.prAnte>
+                                                                </org.eventb.core.prRule>
+                                                            </org.eventb.core.prAnte>
+                                                            <org.eventb.core.prAnte name="+" org.eventb.core.prGoal="p105">
+                                                                <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}" org.eventb.core.prHyps="p10">
+                                                                    <org.eventb.core.prAnte name="'">
+                                                                        <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p10"/>
+                                                                        <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV1={security,reputation,web_design,transparency}" org.eventb.core.prHyps="p87">
+                                                                            <org.eventb.core.prAnte name="'">
+                                                                                <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p87"/>
+                                                                            </org.eventb.core.prAnte>
+                                                                        </org.eventb.core.prRule>
+                                                                    </org.eventb.core.prAnte>
+                                                                </org.eventb.core.prRule>
+                                                            </org.eventb.core.prAnte>
+                                                        </org.eventb.core.prRule>
+                                                    </org.eventb.core.prAnte>
+                                                </org.eventb.core.prRule>
+                                            </org.eventb.core.prAnte>
+                                        </org.eventb.core.prRule>
+                                    </org.eventb.core.prAnte>
+                                </org.eventb.core.prRule>
+                            </org.eventb.core.prAnte>
+                            <org.eventb.core.prString name=".pos" org.eventb.core.prSValue=""/>
+                        </org.eventb.core.prRule>
+                    </org.eventb.core.prAnte>
+                    <org.eventb.core.prString name=".pos" org.eventb.core.prSValue="0"/>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+            <org.eventb.core.prString name=".pos" org.eventb.core.prSValue=""/>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="LV1" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.prIdent name="LV2" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+        <org.eventb.core.prIdent name="appearance" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="cred_high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="cred_low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="cred_medium_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="cred_very_high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="cred_very_low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="credibility" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="customer_service" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="domain_auth" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="header_impl" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="identity_clarity" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="performance" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="reputation" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="return_clarity" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="search" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="security" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="sm_presence" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="ssl_health" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="transparency" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="usability" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="web_design" org.eventb.core.type="LV"/>
+        <org.eventb.core.prPred name="p83" org.eventb.core.predicate="clip∈Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="clip" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p99" org.eventb.core.predicate="¬LV1=LV"/>
+        <org.eventb.core.prPred name="p44" org.eventb.core.predicate="¬return_clarity=appearance"/>
+        <org.eventb.core.prPred name="p49" org.eventb.core.predicate="¬identity_clarity=usability"/>
+        <org.eventb.core.prPred name="p60" org.eventb.core.predicate="¬search=performance"/>
+        <org.eventb.core.prPred name="p32" org.eventb.core.predicate="¬customer_service=sm_presence"/>
+        <org.eventb.core.prPred name="p42" org.eventb.core.predicate="¬return_clarity=performance"/>
+        <org.eventb.core.prPred name="p82" org.eventb.core.predicate="clip∈Q01 × Q01 → Q01∧(∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒(clip(x ↦ y)=x⇔x≥y)∨(clip(x ↦ y)=y⇔y≥x))">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="clip" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p24" org.eventb.core.predicate="¬header_impl=sm_presence"/>
+        <org.eventb.core.prPred name="p91" org.eventb.core.predicate="¬reputation=web_design"/>
+        <org.eventb.core.prPred name="p62" org.eventb.core.predicate="¬search=appearance"/>
+        <org.eventb.core.prPred name="p54" org.eventb.core.predicate="¬sm_presence=usability"/>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="¬ssl_health=return_clarity"/>
+        <org.eventb.core.prPred name="p41" org.eventb.core.predicate="¬return_clarity=search"/>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="¬ssl_health=header_impl"/>
+        <org.eventb.core.prPred name="p95" org.eventb.core.predicate="dom(aggregate)={x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS∧⊤∧(∃rs⦂LT×ℤ·rs∈x∧(prj1 ⦂ ℙ(LT×ℤ×LT))(rs)=t) ∣ x ↦ t}">
+            <org.eventb.core.prIdent name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="aggregate" org.eventb.core.type="ℙ(ℙ(LT×ℤ)×LT×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p90" org.eventb.core.predicate="¬security=transparency"/>
+        <org.eventb.core.prPred name="p73" org.eventb.core.predicate="LV1⊂LV∧LV2⊂LV"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="¬low=high">
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p88" org.eventb.core.predicate="¬security=reputation"/>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="partition(LV1,{security},{reputation},{web_design},{transparency})∧credibility∈LV"/>
+        <org.eventb.core.prPred name="p63" org.eventb.core.predicate="¬performance=usability"/>
+        <org.eventb.core.prPred name="p94" org.eventb.core.predicate="dom(aggregate)={x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS∧t∈LT∧(∃rs⦂LT×ℤ·rs∈x∧(prj1 ⦂ ℙ(LT×ℤ×LT))(rs)=t) ∣ x ↦ t}">
+            <org.eventb.core.prIdent name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="aggregate" org.eventb.core.type="ℙ(ℙ(LT×ℤ)×LT×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="¬ssl_health=sm_presence"/>
+        <org.eventb.core.prPred name="p92" org.eventb.core.predicate="¬reputation=transparency"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="partition(LT,{low},{high},{medium})">
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p78" org.eventb.core.predicate="medium_mf∈MF">
+            <org.eventb.core.prIdent name="medium_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p61" org.eventb.core.predicate="¬search=usability"/>
+        <org.eventb.core.prPred name="p65" org.eventb.core.predicate="¬usability=appearance"/>
+        <org.eventb.core.prPred name="p98" org.eventb.core.predicate="dom(aggregate)={x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS∧(∃rs⦂LT×ℤ·rs∈x∧(prj1 ⦂ ℙ(LT×ℤ×LT))(rs)=t) ∣ x ↦ t}">
+            <org.eventb.core.prIdent name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="aggregate" org.eventb.core.type="ℙ(ℙ(LT×ℤ)×LT×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p67" org.eventb.core.predicate="VARIABLES=Q01 × LT">
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="VARIABLES" org.eventb.core.type="ℙ(ℤ×LT)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p31" org.eventb.core.predicate="¬customer_service=identity_clarity"/>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="cred_very_low_mf∈MF∧cred_low_mf∈MF∧cred_medium_mf∈MF∧cred_high_mf∈MF∧cred_very_high_mf∈MF"/>
+        <org.eventb.core.prPred name="p40" org.eventb.core.predicate="¬return_clarity=domain_auth"/>
+        <org.eventb.core.prPred name="p71" org.eventb.core.predicate="And∈Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="And" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p27" org.eventb.core.predicate="¬header_impl=performance"/>
+        <org.eventb.core.prPred name="p36" org.eventb.core.predicate="¬customer_service=usability"/>
+        <org.eventb.core.prPred name="p45" org.eventb.core.predicate="¬identity_clarity=sm_presence"/>
+        <org.eventb.core.prPred name="p79" org.eventb.core.predicate="high_mf∈MF">
+            <org.eventb.core.prIdent name="high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p102" org.eventb.core.predicate="cred_low_mf∈MF"/>
+        <org.eventb.core.prPred name="p19" org.eventb.core.predicate="¬ssl_health=usability"/>
+        <org.eventb.core.prPred name="p56" org.eventb.core.predicate="¬domain_auth=search"/>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="¬high=medium">
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p29" org.eventb.core.predicate="¬header_impl=appearance"/>
+        <org.eventb.core.prPred name="p37" org.eventb.core.predicate="¬customer_service=appearance"/>
+        <org.eventb.core.prPred name="p57" org.eventb.core.predicate="¬domain_auth=performance"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="credibility∈LV"/>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="¬ssl_health=identity_clarity"/>
+        <org.eventb.core.prPred name="p59" org.eventb.core.predicate="¬domain_auth=appearance"/>
+        <org.eventb.core.prPred name="p72" org.eventb.core.predicate="Or∈Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="Or" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p22" org.eventb.core.predicate="¬header_impl=return_clarity"/>
+        <org.eventb.core.prPred name="p70" org.eventb.core.predicate="And∈{f⦂ℙ(ℤ×ℤ×ℤ)·f∈Q01 × Q01 → Q01 ∣ f}∧Or∈{f⦂ℙ(ℤ×ℤ×ℤ)·f∈Q01 × Q01 → Q01 ∣ f}">
+            <org.eventb.core.prIdent name="And" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="Or" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p74" org.eventb.core.predicate="LV1⊂LV"/>
+        <org.eventb.core.prPred name="p26" org.eventb.core.predicate="¬header_impl=search"/>
+        <org.eventb.core.prPred name="p105" org.eventb.core.predicate="cred_very_high_mf∈MF"/>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}"/>
+        <org.eventb.core.prPred name="p21" org.eventb.core.predicate="¬header_impl=customer_service"/>
+        <org.eventb.core.prPred name="p84" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒(clip(x ↦ y)=x⇔x≥y)∨(clip(x ↦ y)=y⇔y≥x)">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="clip" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p87" org.eventb.core.predicate="LV1={security,reputation,web_design,transparency}"/>
+        <org.eventb.core.prPred name="p25" org.eventb.core.predicate="¬header_impl=domain_auth"/>
+        <org.eventb.core.prPred name="p96" org.eventb.core.predicate="LV1≠LV"/>
+        <org.eventb.core.prPred name="p52" org.eventb.core.predicate="¬sm_presence=search"/>
+        <org.eventb.core.prPred name="p76" org.eventb.core.predicate="low_mf∈MF∧medium_mf∈MF∧high_mf∈MF">
+            <org.eventb.core.prIdent name="high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="medium_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p33" org.eventb.core.predicate="¬customer_service=domain_auth"/>
+        <org.eventb.core.prPred name="p93" org.eventb.core.predicate="¬web_design=transparency"/>
+        <org.eventb.core.prPred name="p43" org.eventb.core.predicate="¬return_clarity=usability"/>
+        <org.eventb.core.prPred name="p50" org.eventb.core.predicate="¬identity_clarity=appearance"/>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="partition(LV2,{ssl_health},{header_impl},{customer_service},{return_clarity},{identity_clarity},{sm_presence},{domain_auth},{search},{performance},{usability},{appearance})"/>
+        <org.eventb.core.prPred name="p30" org.eventb.core.predicate="¬customer_service=return_clarity"/>
+        <org.eventb.core.prPred name="p53" org.eventb.core.predicate="¬sm_presence=performance"/>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="¬ssl_health=domain_auth"/>
+        <org.eventb.core.prPred name="p64" org.eventb.core.predicate="¬performance=appearance"/>
+        <org.eventb.core.prPred name="p103" org.eventb.core.predicate="cred_medium_mf∈MF"/>
+        <org.eventb.core.prPred name="p104" org.eventb.core.predicate="cred_high_mf∈MF"/>
+        <org.eventb.core.prPred name="p77" org.eventb.core.predicate="low_mf∈MF">
+            <org.eventb.core.prIdent name="low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p86" org.eventb.core.predicate="∀x⦂ℙ(ℤ),y⦂ℙ(ℤ)·x∈ℙ1(Q01)∧y∈ℙ1(Q01)⇒(defuzzify(x ↦ y)=sum(Prd(x ↦ y)) ÷ sum(y)⇔¬sum(y)=0)">
+            <org.eventb.core.prIdent name="Prd" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="defuzzify" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℤ)"/>
+            <org.eventb.core.prIdent name="sum" org.eventb.core.type="ℙ(ℙ(ℤ)×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p47" org.eventb.core.predicate="¬identity_clarity=search"/>
+        <org.eventb.core.prPred name="p55" org.eventb.core.predicate="¬sm_presence=appearance"/>
+        <org.eventb.core.prPred name="p81" org.eventb.core.predicate="FIRING_STRENGTHS=ℙ1(LT × Q01)">
+            <org.eventb.core.prIdent name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p89" org.eventb.core.predicate="¬security=web_design"/>
+        <org.eventb.core.prPred name="p18" org.eventb.core.predicate="¬ssl_health=performance"/>
+        <org.eventb.core.prPred name="p85" org.eventb.core.predicate="∀x⦂ℙ(ℤ),y⦂ℙ(ℤ)·x∈ℙ1(Q01)∧y∈ℙ1(Q01)⇒(defuzzify(x ↦ y)=sum(Prd(x ↦ y)) ÷ sum(y)⇔sum(y)≠0)">
+            <org.eventb.core.prIdent name="Prd" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="defuzzify" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℤ)"/>
+            <org.eventb.core.prIdent name="sum" org.eventb.core.type="ℙ(ℙ(ℤ)×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p46" org.eventb.core.predicate="¬identity_clarity=domain_auth"/>
+        <org.eventb.core.prPred name="p58" org.eventb.core.predicate="¬domain_auth=usability"/>
+        <org.eventb.core.prPred name="p100" org.eventb.core.predicate="¬LV2=LV"/>
+        <org.eventb.core.prPred name="p68" org.eventb.core.predicate="MF={f⦂ℙ(ℤ×ℤ)·f∈ℤ → Q01 ∣ f}">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p80" org.eventb.core.predicate="FIRING_STRENGTHS={r⦂ℙ(LT×ℤ)·r∈ℙ1(LT × Q01) ∣ r}">
+            <org.eventb.core.prIdent name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p20" org.eventb.core.predicate="¬ssl_health=appearance"/>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="¬ssl_health=search"/>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="LT={low,high,medium}">
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p101" org.eventb.core.predicate="cred_very_low_mf∈MF"/>
+        <org.eventb.core.prPred name="p48" org.eventb.core.predicate="¬identity_clarity=performance"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="LV1={security,reputation,web_design,transparency}∧¬security=reputation∧¬security=web_design∧¬security=transparency∧¬reputation=web_design∧¬reputation=transparency∧¬web_design=transparency"/>
+        <org.eventb.core.prPred name="p23" org.eventb.core.predicate="¬header_impl=identity_clarity"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="¬ssl_health=customer_service"/>
+        <org.eventb.core.prPred name="p34" org.eventb.core.predicate="¬customer_service=search"/>
+        <org.eventb.core.prPred name="p75" org.eventb.core.predicate="LV2⊂LV"/>
+        <org.eventb.core.prPred name="p38" org.eventb.core.predicate="¬return_clarity=identity_clarity"/>
+        <org.eventb.core.prPred name="p28" org.eventb.core.predicate="¬header_impl=usability"/>
+        <org.eventb.core.prPred name="p35" org.eventb.core.predicate="¬customer_service=performance"/>
+        <org.eventb.core.prPred name="p39" org.eventb.core.predicate="¬return_clarity=sm_presence"/>
+        <org.eventb.core.prPred name="p97" org.eventb.core.predicate="LV2≠LV"/>
+        <org.eventb.core.prPred name="p66" org.eventb.core.predicate="VARIABLES={x⦂ℤ×LT·x∈Q01 × LT ∣ x}">
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+            <org.eventb.core.prIdent name="VARIABLES" org.eventb.core.type="ℙ(ℤ×LT)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p69" org.eventb.core.predicate="MF=ℤ → Q01">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="¬low=medium">
+            <org.eventb.core.prIdent name="LT" org.eventb.core.type="ℙ(LT)"/>
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p51" org.eventb.core.predicate="¬sm_presence=domain_auth"/>
+        <org.eventb.core.prReas name="r3" org.eventb.core.prRID="org.eventb.core.seqprover.conj:0"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.partitionRewrites"/>
+        <org.eventb.core.prReas name="r4" org.eventb.core.prRID="org.eventb.core.seqprover.eqL2:1"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL5:0"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="axm5/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="f,y0,y,f0" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19,p20,p21,p22,p23,p24,p25,p26,p27,p28,p29,p30,p31,p32" org.eventb.core.prSets="LT,LV">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="Partition rewrites in hyp (partition(LT,{low},{high},{medium}))" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p7" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p33,p34,p35,p36"/>
+                <org.eventb.core.prHypAction name="SELECT1" org.eventb.core.prHyps="p33,p34,p35,p36"/>
+                <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="Partition rewrites in hyp (partition(LV1,{security},{reputation},{web_design},{transparency}))" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p30" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p37,p38"/>
+                        <org.eventb.core.prHypAction name="SELECT1" org.eventb.core.prHyps="p37,p38"/>
+                        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="Partition rewrites in hyp (partition(LV2,{ssl_health},{header_impl},{customer_service},{return_clarity},{identity_clarity},{sm_presence},{domain_auth},{search},{performance},{usability},{appearance}))" org.eventb.core.prHyps="">
+                            <org.eventb.core.prAnte name="'">
+                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p27" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p39,p40,p41,p42,p43,p44,p45,p46,p47,p48,p49,p50,p51,p52,p53,p54,p55,p56,p57,p58,p59,p60,p61,p62,p63,p64,p65,p66,p67,p68,p69,p70,p71,p72,p73,p74,p75,p76,p77,p78,p79,p80,p81,p82,p83,p84,p85,p86,p87,p88,p89,p90,p91,p92,p93,p94"/>
+                                <org.eventb.core.prHypAction name="SELECT1" org.eventb.core.prHyps="p39,p40,p41,p42,p43,p44,p45,p46,p47,p48,p49,p50,p51,p52,p53,p54,p55,p56,p57,p58,p59,p60,p61,p62,p63,p64,p65,p66,p67,p68,p69,p70,p71,p72,p73,p74,p75,p76,p77,p78,p79,p80,p81,p82,p83,p84,p85,p86,p87,p88,p89,p90,p91,p92,p93,p94"/>
+                                <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="Partition rewrites in hyp (partition(LT,{low},{high},{medium},{very_high},{very_low}))" org.eventb.core.prHyps="">
+                                    <org.eventb.core.prAnte name="'">
+                                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p31" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p95,p34,p35,p96,p97,p36,p98,p99,p100,p101,p102"/>
+                                        <org.eventb.core.prHypAction name="SELECT1" org.eventb.core.prHyps="p95,p34,p35,p96,p97,p36,p98,p99,p100,p101,p102"/>
+                                        <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+                                            <org.eventb.core.prAnte name="'">
+                                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p15" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p103"/>
+                                                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p5" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p104"/>
+                                                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p14" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p105,p106"/>
+                                                <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p28" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p107,p108"/>
+                                                <org.eventb.core.prHypAction name="REWRITE4" org.eventb.core.prHidden="p19" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p109,p110,p111"/>
+                                                <org.eventb.core.prHypAction name="REWRITE5" org.eventb.core.prHidden="p1" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p112"/>
+                                                <org.eventb.core.prHypAction name="REWRITE6" org.eventb.core.prHidden="p16" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p113,p114"/>
+                                                <org.eventb.core.prHypAction name="REWRITE7" org.eventb.core.prHidden="p17" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p115"/>
+                                                <org.eventb.core.prHypAction name="REWRITE8" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p116"/>
+                                                <org.eventb.core.prHypAction name="REWRITE9" org.eventb.core.prHidden="p22" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p117,p118,p119,p120,p121"/>
+                                                <org.eventb.core.prHypAction name="REWRITE10" org.eventb.core.prHidden="p122" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p123,p124"/>
+                                                <org.eventb.core.prHypAction name="REWRITE11" org.eventb.core.prHidden="p37" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p125,p126,p127,p128,p129,p130,p131"/>
+                                                <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
+                                                    <org.eventb.core.prAnte name="'">
+                                                        <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p38"/>
+                                                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p107" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p132"/>
+                                                        <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p108" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p133"/>
+                                                        <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p115" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p134"/>
+                                                        <org.eventb.core.prHypAction name="HIDE4" org.eventb.core.prHyps="p123"/>
+                                                        <org.eventb.core.prHypAction name="HIDE5" org.eventb.core.prHyps="p124"/>
+                                                        <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+                                                            <org.eventb.core.prAnte name="'">
+                                                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p132" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p135"/>
+                                                                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p133" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p136"/>
+                                                                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p134" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p137"/>
+                                                                <org.eventb.core.prRule name="r3" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="∀ goal (frees f,y)" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="">
+                                                                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p138">
+                                                                        <org.eventb.core.prIdent name="f" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+                                                                        <org.eventb.core.prIdent name="y" org.eventb.core.type="ℙ(ℤ)"/>
+                                                                        <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⇒ goal" org.eventb.core.prGoal="p138" org.eventb.core.prHyps="">
+                                                                            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p141" org.eventb.core.prHyps="p139,p140">
+                                                                                <org.eventb.core.prRule name="r5" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="∧ goal" org.eventb.core.prGoal="p141" org.eventb.core.prHyps="">
+                                                                                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p142">
+                                                                                        <org.eventb.core.prRule name="r6" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}" org.eventb.core.prHyps="p39">
+                                                                                            <org.eventb.core.prAnte name="'">
+                                                                                                <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p39"/>
+                                                                                                <org.eventb.core.prRule name="r6" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV1={security,reputation,web_design,transparency}" org.eventb.core.prHyps="p125">
+                                                                                                    <org.eventb.core.prAnte name="'">
+                                                                                                        <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p125"/>
+                                                                                                        <org.eventb.core.prRule name="r7" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p142" org.eventb.core.prHyps="p23,p13,p3,p11,p25,p29,p26,p2,p8,p24,p9,p20,p18,p6,p12,p21,p32,p10,p33,p34,p35,p36,p39,p40,p41,p42,p43,p44,p45,p46,p47,p48,p49,p50,p51,p52,p53,p54,p55,p56,p57,p58,p59,p60,p61,p62,p63,p64,p65,p66,p67,p68,p69,p70,p71,p72,p73,p74,p75,p76,p77,p78,p79,p80,p81,p82,p83,p84,p85,p86,p87,p88,p89,p90,p91,p92,p93,p94,p95,p96,p97,p98,p99,p100,p101,p102,p103,p104,p105,p106,p109,p110,p111,p112,p113,p114,p116,p117,p118,p119,p120,p121,p125,p126,p127,p128,p129,p130,p131,p135,p136,p137,p139,p140">
+                                                                                                            <org.eventb.core.prString name=".arg" org.eventb.core.prSValue="0;1:500"/>
+                                                                                                        </org.eventb.core.prRule>
+                                                                                                    </org.eventb.core.prAnte>
+                                                                                                </org.eventb.core.prRule>
+                                                                                            </org.eventb.core.prAnte>
+                                                                                        </org.eventb.core.prRule>
+                                                                                    </org.eventb.core.prAnte>
+                                                                                    <org.eventb.core.prAnte name="(" org.eventb.core.prGoal="p143">
+                                                                                        <org.eventb.core.prRule name="r8" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="functional goal" org.eventb.core.prGoal="p143" org.eventb.core.prHyps="p10"/>
+                                                                                    </org.eventb.core.prAnte>
+                                                                                    <org.eventb.core.prAnte name=")" org.eventb.core.prGoal="p144">
+                                                                                        <org.eventb.core.prRule name="r3" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="∀ goal (frees f0,y0)" org.eventb.core.prGoal="p144" org.eventb.core.prHyps="">
+                                                                                            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p145">
+                                                                                                <org.eventb.core.prIdent name="f0" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+                                                                                                <org.eventb.core.prIdent name="y0" org.eventb.core.type="ℤ"/>
+                                                                                                <org.eventb.core.prRule name="r4" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⇒ goal" org.eventb.core.prGoal="p145" org.eventb.core.prHyps="">
+                                                                                                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p147" org.eventb.core.prHyps="p146">
+                                                                                                        <org.eventb.core.prRule name="r5" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="∧ goal" org.eventb.core.prGoal="p147" org.eventb.core.prHyps="">
+                                                                                                            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p148">
+                                                                                                                <org.eventb.core.prRule name="r6" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}" org.eventb.core.prHyps="p39">
+                                                                                                                    <org.eventb.core.prAnte name="'">
+                                                                                                                        <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p39"/>
+                                                                                                                        <org.eventb.core.prRule name="r6" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV1={security,reputation,web_design,transparency}" org.eventb.core.prHyps="p125">
+                                                                                                                            <org.eventb.core.prAnte name="'">
+                                                                                                                                <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p125"/>
+                                                                                                                                <org.eventb.core.prRule name="r7" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p148" org.eventb.core.prHyps="p23,p13,p3,p11,p25,p29,p26,p2,p8,p24,p9,p20,p18,p6,p12,p21,p32,p10,p33,p34,p35,p36,p39,p40,p41,p42,p43,p44,p45,p46,p47,p48,p49,p50,p51,p52,p53,p54,p55,p56,p57,p58,p59,p60,p61,p62,p63,p64,p65,p66,p67,p68,p69,p70,p71,p72,p73,p74,p75,p76,p77,p78,p79,p80,p81,p82,p83,p84,p85,p86,p87,p88,p89,p90,p91,p92,p93,p94,p95,p96,p97,p98,p99,p100,p101,p102,p103,p104,p105,p106,p109,p110,p111,p112,p113,p114,p116,p117,p118,p119,p120,p121,p125,p126,p127,p128,p129,p130,p131,p135,p136,p137,p139,p140,p146">
+                                                                                                                                    <org.eventb.core.prString name=".arg" org.eventb.core.prSValue="0;1:500"/>
+                                                                                                                                </org.eventb.core.prRule>
+                                                                                                                            </org.eventb.core.prAnte>
+                                                                                                                        </org.eventb.core.prRule>
+                                                                                                                    </org.eventb.core.prAnte>
+                                                                                                                </org.eventb.core.prRule>
+                                                                                                            </org.eventb.core.prAnte>
+                                                                                                            <org.eventb.core.prAnte name="(" org.eventb.core.prGoal="p149">
+                                                                                                                <org.eventb.core.prRule name="r6" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}" org.eventb.core.prHyps="p39">
+                                                                                                                    <org.eventb.core.prAnte name="'">
+                                                                                                                        <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p39"/>
+                                                                                                                        <org.eventb.core.prRule name="r6" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="eh with LV1={security,reputation,web_design,transparency}" org.eventb.core.prHyps="p125">
+                                                                                                                            <org.eventb.core.prAnte name="'">
+                                                                                                                                <org.eventb.core.prHypAction name="DESELECT0" org.eventb.core.prHyps="p125"/>
+                                                                                                                                <org.eventb.core.prRule name="r7" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p149" org.eventb.core.prHyps="p23,p13,p3,p11,p25,p29,p26,p2,p8,p24,p9,p20,p18,p6,p12,p21,p32,p10,p33,p34,p35,p36,p39,p40,p41,p42,p43,p44,p45,p46,p47,p48,p49,p50,p51,p52,p53,p54,p55,p56,p57,p58,p59,p60,p61,p62,p63,p64,p65,p66,p67,p68,p69,p70,p71,p72,p73,p74,p75,p76,p77,p78,p79,p80,p81,p82,p83,p84,p85,p86,p87,p88,p89,p90,p91,p92,p93,p94,p95,p96,p97,p98,p99,p100,p101,p102,p103,p104,p105,p106,p109,p110,p111,p112,p113,p114,p116,p117,p118,p119,p120,p121,p125,p126,p127,p128,p129,p130,p131,p135,p136,p137,p139,p140,p146">
+                                                                                                                                    <org.eventb.core.prString name=".arg" org.eventb.core.prSValue="0;1:500"/>
+                                                                                                                                </org.eventb.core.prRule>
+                                                                                                                            </org.eventb.core.prAnte>
+                                                                                                                        </org.eventb.core.prRule>
+                                                                                                                    </org.eventb.core.prAnte>
+                                                                                                                </org.eventb.core.prRule>
+                                                                                                            </org.eventb.core.prAnte>
+                                                                                                        </org.eventb.core.prRule>
+                                                                                                    </org.eventb.core.prAnte>
+                                                                                                </org.eventb.core.prRule>
+                                                                                            </org.eventb.core.prAnte>
+                                                                                        </org.eventb.core.prRule>
+                                                                                    </org.eventb.core.prAnte>
+                                                                                </org.eventb.core.prRule>
+                                                                            </org.eventb.core.prAnte>
+                                                                        </org.eventb.core.prRule>
+                                                                    </org.eventb.core.prAnte>
+                                                                </org.eventb.core.prRule>
+                                                            </org.eventb.core.prAnte>
+                                                        </org.eventb.core.prRule>
+                                                    </org.eventb.core.prAnte>
+                                                </org.eventb.core.prRule>
+                                            </org.eventb.core.prAnte>
+                                        </org.eventb.core.prRule>
+                                    </org.eventb.core.prAnte>
+                                    <org.eventb.core.prString name=".pos" org.eventb.core.prSValue=""/>
+                                </org.eventb.core.prRule>
+                            </org.eventb.core.prAnte>
+                            <org.eventb.core.prString name=".pos" org.eventb.core.prSValue=""/>
+                        </org.eventb.core.prRule>
+                    </org.eventb.core.prAnte>
+                    <org.eventb.core.prString name=".pos" org.eventb.core.prSValue="0"/>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+            <org.eventb.core.prString name=".pos" org.eventb.core.prSValue=""/>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="And" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="Clip" org.eventb.core.type="ℙ(ℤ×ℙ(ℤ)×ℙ(ℤ))"/>
+        <org.eventb.core.prIdent name="FIRING_STRENGTHS" org.eventb.core.type="ℙ(ℙ(LT×ℤ))"/>
+        <org.eventb.core.prIdent name="LV1" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.prIdent name="LV2" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ))"/>
+        <org.eventb.core.prIdent name="Or" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="Prd" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ))"/>
+        <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(ℤ)"/>
+        <org.eventb.core.prIdent name="VARIABLES" org.eventb.core.type="ℙ(ℤ×ℤ×LT)"/>
+        <org.eventb.core.prIdent name="aggregate" org.eventb.core.type="ℙ(ℙ(ℤ)×ℤ)"/>
+        <org.eventb.core.prIdent name="appearance" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="apply_mf" org.eventb.core.type="ℙ(ℙ(ℤ×ℤ)×ℙ(ℤ)×ℙ(ℤ))"/>
+        <org.eventb.core.prIdent name="clip" org.eventb.core.type="ℙ(ℤ×ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="collect_rule_t" org.eventb.core.type="ℙ(ℙ(LT×ℤ)×LT×ℙ(LT×ℤ))"/>
+        <org.eventb.core.prIdent name="cred_high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="cred_low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="cred_medium_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="cred_very_high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="cred_very_low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="credibility" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="customer_service" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="defuzzify" org.eventb.core.type="ℙ(ℙ(ℤ)×ℙ(ℤ)×ℤ)"/>
+        <org.eventb.core.prIdent name="domain_auth" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="header_impl" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+        <org.eventb.core.prIdent name="high_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="identity_clarity" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+        <org.eventb.core.prIdent name="low_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        <org.eventb.core.prIdent name="medium_mf" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        <org.eventb.core.prIdent name="performance" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="reputation" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="return_clarity" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="search" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="security" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="sm_presence" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="ssl_health" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="sum" org.eventb.core.type="ℙ(ℙ(ℤ)×ℤ)"/>
+        <org.eventb.core.prIdent name="transparency" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="usability" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="very_high" org.eventb.core.type="LT"/>
+        <org.eventb.core.prIdent name="very_low" org.eventb.core.type="LT"/>
+        <org.eventb.core.prIdent name="web_design" org.eventb.core.type="LV"/>
+        <org.eventb.core.prPred name="p113" org.eventb.core.predicate="clip∈Q01 × Q01 → Q01"/>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="FIRING_STRENGTHS={r⦂ℙ(LT×ℤ)·r∈ℙ(LT × Q01) ∣ r}"/>
+        <org.eventb.core.prPred name="p149" org.eventb.core.predicate="f0∈ℤ ⇸ ℤ">
+            <org.eventb.core.prIdent name="f0" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p135" org.eventb.core.predicate="¬LV1=LV"/>
+        <org.eventb.core.prPred name="p147" org.eventb.core.predicate="y0∈dom(f0)∧f0∈ℤ ⇸ ℤ">
+            <org.eventb.core.prIdent name="f0" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="y0" org.eventb.core.type="ℤ"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p73" org.eventb.core.predicate="¬return_clarity=appearance"/>
+        <org.eventb.core.prPred name="p78" org.eventb.core.predicate="¬identity_clarity=usability"/>
+        <org.eventb.core.prPred name="p89" org.eventb.core.predicate="¬search=performance"/>
+        <org.eventb.core.prPred name="p122" org.eventb.core.predicate="very_high∈LT∧very_low∈LT"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Prd∈ℙ1(Q01) × ℙ1(Q01) → ℙ1(ℕ)"/>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="apply_mf∈MF × ℙ1(Q01) → ℙ1(Q01)"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="dom(sum)={x⦂ℙ(ℤ)·x∈ℙ1(ℕ)∨x∈ℙ1(Q01) ∣ x}"/>
+        <org.eventb.core.prPred name="p61" org.eventb.core.predicate="¬customer_service=sm_presence"/>
+        <org.eventb.core.prPred name="p138" org.eventb.core.predicate="f∈MF∧y⊆Q01⇒f ↦ y∈dom(apply_mf)∧apply_mf∈ℙ(ℤ × ℤ) × ℙ(ℤ) ⇸ ℙ(ℤ)∧(∀f⦂ℙ(ℤ×ℤ),y0⦂ℤ·y0∈Q01⇒y0∈dom(f)∧f∈ℤ ⇸ ℤ)">
+            <org.eventb.core.prIdent name="f" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="y" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p71" org.eventb.core.predicate="¬return_clarity=performance"/>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="clip∈Q01 × Q01 → Q01∧(∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒(clip(x ↦ y)=x⇔x≥y)∨(clip(x ↦ y)=y⇔y≥x))"/>
+        <org.eventb.core.prPred name="p53" org.eventb.core.predicate="¬header_impl=sm_presence"/>
+        <org.eventb.core.prPred name="p129" org.eventb.core.predicate="¬reputation=web_design"/>
+        <org.eventb.core.prPred name="p91" org.eventb.core.predicate="¬search=appearance"/>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="∀x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS∧t∈LT⇒collect_rule_t(x ↦ t)=x ∖ {r⦂LT×ℤ·r∈x∧(prj1 ⦂ ℙ(LT×ℤ×LT))(r)≠t ∣ r}"/>
+        <org.eventb.core.prPred name="p83" org.eventb.core.predicate="¬sm_presence=usability"/>
+        <org.eventb.core.prPred name="p42" org.eventb.core.predicate="¬ssl_health=return_clarity"/>
+        <org.eventb.core.prPred name="p70" org.eventb.core.predicate="¬return_clarity=search"/>
+        <org.eventb.core.prPred name="p40" org.eventb.core.predicate="¬ssl_health=header_impl"/>
+        <org.eventb.core.prPred name="p101" org.eventb.core.predicate="¬medium=very_low"/>
+        <org.eventb.core.prPred name="p20" org.eventb.core.predicate="dom(defuzzify)={xy⦂ℙ(ℤ)×ℙ(ℤ)·(prj1 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy)∈ℙ1(Q01)∧(prj2 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy)∈ℙ1(Q01)∧card((prj1 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy))=card((prj2 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy)) ∣ xy}"/>
+        <org.eventb.core.prPred name="p25" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒(Or(x ↦ y)=x⇔x≥y)"/>
+        <org.eventb.core.prPred name="p26" org.eventb.core.predicate="defuzzify∈ℙ1(Q01) × ℙ1(Q01) → ℕ"/>
+        <org.eventb.core.prPred name="p128" org.eventb.core.predicate="¬security=transparency"/>
+        <org.eventb.core.prPred name="p28" org.eventb.core.predicate="LV1⊂LV∧LV2⊂LV"/>
+        <org.eventb.core.prPred name="p134" org.eventb.core.predicate="∀x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS∧⊤⇒collect_rule_t(x ↦ t)=x ∖ {r⦂LT×ℤ·r∈x∧¬(prj1 ⦂ ℙ(LT×ℤ×LT))(r)=t ∣ r}"/>
+        <org.eventb.core.prPred name="p34" org.eventb.core.predicate="¬low=high"/>
+        <org.eventb.core.prPred name="p126" org.eventb.core.predicate="¬security=reputation"/>
+        <org.eventb.core.prPred name="p29" org.eventb.core.predicate="aggregate∈ℙ1(Q01) → Q01"/>
+        <org.eventb.core.prPred name="p30" org.eventb.core.predicate="partition(LV1,{security},{reputation},{web_design},{transparency})∧credibility∈LV"/>
+        <org.eventb.core.prPred name="p31" org.eventb.core.predicate="partition(LT,{low},{high},{medium},{very_high},{very_low})"/>
+        <org.eventb.core.prPred name="p97" org.eventb.core.predicate="¬low=very_low"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ,z⦂ℤ·x∈Q01∧y∈Q01∧z∈Q01⇒Or(10 ↦ x)=10∧Or(Or(x ↦ y) ↦ z)=Or(x ↦ Or(y ↦ z))"/>
+        <org.eventb.core.prPred name="p92" org.eventb.core.predicate="¬performance=usability"/>
+        <org.eventb.core.prPred name="p44" org.eventb.core.predicate="¬ssl_health=sm_presence"/>
+        <org.eventb.core.prPred name="p130" org.eventb.core.predicate="¬reputation=transparency"/>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="partition(LT,{low},{high},{medium})"/>
+        <org.eventb.core.prPred name="p110" org.eventb.core.predicate="medium_mf∈MF"/>
+        <org.eventb.core.prPred name="p90" org.eventb.core.predicate="¬search=usability"/>
+        <org.eventb.core.prPred name="p94" org.eventb.core.predicate="¬usability=appearance"/>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="∀f⦂ℙ(ℤ×ℤ),y⦂ℙ(ℤ)·f∈MF∧y⊆Q01⇒f ↦ y∈dom(apply_mf)∧apply_mf∈ℙ(ℤ × ℤ) × ℙ(ℤ) ⇸ ℙ(ℤ)∧(∀f⦂ℙ(ℤ×ℤ),y0⦂ℤ·y0∈Q01⇒y0∈dom(f)∧f∈ℤ ⇸ ℤ)"/>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ,z⦂ℤ·x∈Q01∧y∈Q01∧z∈Q01⇒And(0 ↦ x)=0∧And(And(x ↦ y) ↦ z)=And(x ↦ And(y ↦ z))"/>
+        <org.eventb.core.prPred name="p18" org.eventb.core.predicate="∀xy⦂ℙ(ℤ)×ℙ(ℤ)·(prj1 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy)∈ℙ1(Q01)∧(prj2 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy)∈ℙ1(Q01)⇒finite((prj1 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy))∧finite((prj2 ⦂ ℙ(ℙ(ℤ)×ℙ(ℤ)×ℙ(ℤ)))(xy))"/>
+        <org.eventb.core.prPred name="p60" org.eventb.core.predicate="¬customer_service=identity_clarity"/>
+        <org.eventb.core.prPred name="p22" org.eventb.core.predicate="cred_very_low_mf∈MF∧cred_low_mf∈MF∧cred_medium_mf∈MF∧cred_high_mf∈MF∧cred_very_high_mf∈MF"/>
+        <org.eventb.core.prPred name="p124" org.eventb.core.predicate="very_low∈LT"/>
+        <org.eventb.core.prPred name="p69" org.eventb.core.predicate="¬return_clarity=domain_auth"/>
+        <org.eventb.core.prPred name="p146" org.eventb.core.predicate="y0∈Q01">
+            <org.eventb.core.prIdent name="y0" org.eventb.core.type="ℤ"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p96" org.eventb.core.predicate="¬low=very_high"/>
+        <org.eventb.core.prPred name="p105" org.eventb.core.predicate="And∈Q01 × Q01 → Q01"/>
+        <org.eventb.core.prPred name="p56" org.eventb.core.predicate="¬header_impl=performance"/>
+        <org.eventb.core.prPred name="p65" org.eventb.core.predicate="¬customer_service=usability"/>
+        <org.eventb.core.prPred name="p95" org.eventb.core.predicate="LT={low,high,medium,very_high,very_low}"/>
+        <org.eventb.core.prPred name="p100" org.eventb.core.predicate="¬medium=very_high"/>
+        <org.eventb.core.prPred name="p140" org.eventb.core.predicate="y⊆Q01">
+            <org.eventb.core.prIdent name="y" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p74" org.eventb.core.predicate="¬identity_clarity=sm_presence"/>
+        <org.eventb.core.prPred name="p98" org.eventb.core.predicate="¬high=very_high"/>
+        <org.eventb.core.prPred name="p111" org.eventb.core.predicate="high_mf∈MF"/>
+        <org.eventb.core.prPred name="p118" org.eventb.core.predicate="cred_low_mf∈MF"/>
+        <org.eventb.core.prPred name="p148" org.eventb.core.predicate="y0∈dom(f0)">
+            <org.eventb.core.prIdent name="f0" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="y0" org.eventb.core.type="ℤ"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="sum∈ℙ1(ℕ)∪ℙ1(Q01) → ℕ"/>
+        <org.eventb.core.prPred name="p141" org.eventb.core.predicate="f ↦ y∈dom(apply_mf)∧apply_mf∈ℙ(ℤ × ℤ) × ℙ(ℤ) ⇸ ℙ(ℤ)∧(∀f⦂ℙ(ℤ×ℤ),y0⦂ℤ·y0∈Q01⇒y0∈dom(f)∧f∈ℤ ⇸ ℤ)">
+            <org.eventb.core.prIdent name="f" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="y" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p48" org.eventb.core.predicate="¬ssl_health=usability"/>
+        <org.eventb.core.prPred name="p85" org.eventb.core.predicate="¬domain_auth=search"/>
+        <org.eventb.core.prPred name="p116" org.eventb.core.predicate="dom(aggregate)={x⦂ℙ(ℤ)·x⊆Q01∧¬x=(∅ ⦂ ℙ(ℤ)) ∣ x}"/>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="dom(aggregate)={x⦂ℙ(ℤ)·x⊆Q01∧x≠(∅ ⦂ ℙ(ℤ)) ∣ x}"/>
+        <org.eventb.core.prPred name="p102" org.eventb.core.predicate="¬very_high=very_low"/>
+        <org.eventb.core.prPred name="p36" org.eventb.core.predicate="¬high=medium"/>
+        <org.eventb.core.prPred name="p58" org.eventb.core.predicate="¬header_impl=appearance"/>
+        <org.eventb.core.prPred name="p66" org.eventb.core.predicate="¬customer_service=appearance"/>
+        <org.eventb.core.prPred name="p86" org.eventb.core.predicate="¬domain_auth=performance"/>
+        <org.eventb.core.prPred name="p112" org.eventb.core.predicate="FIRING_STRENGTHS=ℙ(LT × Q01)"/>
+        <org.eventb.core.prPred name="p38" org.eventb.core.predicate="credibility∈LV"/>
+        <org.eventb.core.prPred name="p137" org.eventb.core.predicate="∀x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS⇒collect_rule_t(x ↦ t)=x ∖ {r⦂LT×ℤ·r∈x∧¬(prj1 ⦂ ℙ(LT×ℤ×LT))(r)=t ∣ r}"/>
+        <org.eventb.core.prPred name="p43" org.eventb.core.predicate="¬ssl_health=identity_clarity"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="∀x⦂ℙ(ℤ),y⦂ℙ(ℤ)·x∈ℙ1(Q01)∧y∈ℙ1(Q01)⇒(Prd(x ↦ y)∈ℙ1(ℕ)⇔card(x)=card(y))"/>
+        <org.eventb.core.prPred name="p88" org.eventb.core.predicate="¬domain_auth=appearance"/>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒(And(x ↦ y)=x⇔x≤y)"/>
+        <org.eventb.core.prPred name="p106" org.eventb.core.predicate="Or∈Q01 × Q01 → Q01"/>
+        <org.eventb.core.prPred name="p51" org.eventb.core.predicate="¬header_impl=return_clarity"/>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="And∈{f⦂ℙ(ℤ×ℤ×ℤ)·f∈Q01 × Q01 → Q01 ∣ f}∧Or∈{f⦂ℙ(ℤ×ℤ×ℤ)·f∈Q01 × Q01 → Q01 ∣ f}"/>
+        <org.eventb.core.prPred name="p107" org.eventb.core.predicate="LV1⊂LV"/>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="VARIABLES={x⦂ℤ×ℤ×LT·x∈ℤ × Q01 × LT ∣ x}"/>
+        <org.eventb.core.prPred name="p55" org.eventb.core.predicate="¬header_impl=search"/>
+        <org.eventb.core.prPred name="p121" org.eventb.core.predicate="cred_very_high_mf∈MF"/>
+        <org.eventb.core.prPred name="p39" org.eventb.core.predicate="LV2={ssl_health,header_impl,customer_service,return_clarity,identity_clarity,sm_presence,domain_auth,search,performance,usability,appearance}"/>
+        <org.eventb.core.prPred name="p50" org.eventb.core.predicate="¬header_impl=customer_service"/>
+        <org.eventb.core.prPred name="p114" org.eventb.core.predicate="∀x⦂ℤ,y⦂ℤ·x∈Q01∧y∈Q01⇒(clip(x ↦ y)=x⇔x≥y)∨(clip(x ↦ y)=y⇔y≥x)"/>
+        <org.eventb.core.prPred name="p125" org.eventb.core.predicate="LV1={security,reputation,web_design,transparency}"/>
+        <org.eventb.core.prPred name="p54" org.eventb.core.predicate="¬header_impl=domain_auth"/>
+        <org.eventb.core.prPred name="p132" org.eventb.core.predicate="LV1≠LV"/>
+        <org.eventb.core.prPred name="p144" org.eventb.core.predicate="∀f⦂ℙ(ℤ×ℤ),y0⦂ℤ·y0∈Q01⇒y0∈dom(f)∧f∈ℤ ⇸ ℤ"/>
+        <org.eventb.core.prPred name="p81" org.eventb.core.predicate="¬sm_presence=search"/>
+        <org.eventb.core.prPred name="p19" org.eventb.core.predicate="low_mf∈MF∧medium_mf∈MF∧high_mf∈MF"/>
+        <org.eventb.core.prPred name="p123" org.eventb.core.predicate="very_high∈LT"/>
+        <org.eventb.core.prPred name="p62" org.eventb.core.predicate="¬customer_service=domain_auth"/>
+        <org.eventb.core.prPred name="p131" org.eventb.core.predicate="¬web_design=transparency"/>
+        <org.eventb.core.prPred name="p21" org.eventb.core.predicate="∀x⦂ℙ(ℤ),y⦂ℙ(ℤ)·x∈ℙ1(Q01)∧y∈ℙ1(Q01)⇒(sum(y)&gt;0⇒defuzzify(x ↦ y)=sum(Prd(x ↦ y)) ÷ sum(y))∧(sum(y)=0⇒defuzzify(x ↦ y)=(max(x)+min(x)) ÷ 2)"/>
+        <org.eventb.core.prPred name="p72" org.eventb.core.predicate="¬return_clarity=usability"/>
+        <org.eventb.core.prPred name="p79" org.eventb.core.predicate="¬identity_clarity=appearance"/>
+        <org.eventb.core.prPred name="p27" org.eventb.core.predicate="partition(LV2,{ssl_health},{header_impl},{customer_service},{return_clarity},{identity_clarity},{sm_presence},{domain_auth},{search},{performance},{usability},{appearance})"/>
+        <org.eventb.core.prPred name="p59" org.eventb.core.predicate="¬customer_service=return_clarity"/>
+        <org.eventb.core.prPred name="p82" org.eventb.core.predicate="¬sm_presence=performance"/>
+        <org.eventb.core.prPred name="p45" org.eventb.core.predicate="¬ssl_health=domain_auth"/>
+        <org.eventb.core.prPred name="p93" org.eventb.core.predicate="¬performance=appearance"/>
+        <org.eventb.core.prPred name="p142" org.eventb.core.predicate="f ↦ y∈dom(apply_mf)">
+            <org.eventb.core.prIdent name="f" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="y" org.eventb.core.type="ℙ(ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p32" org.eventb.core.predicate="∀x⦂ℙ(ℤ)·x∈dom(aggregate)⇒aggregate(x)=max(x)"/>
+        <org.eventb.core.prPred name="p119" org.eventb.core.predicate="cred_medium_mf∈MF"/>
+        <org.eventb.core.prPred name="p120" org.eventb.core.predicate="cred_high_mf∈MF"/>
+        <org.eventb.core.prPred name="p109" org.eventb.core.predicate="low_mf∈MF"/>
+        <org.eventb.core.prPred name="p76" org.eventb.core.predicate="¬identity_clarity=search"/>
+        <org.eventb.core.prPred name="p84" org.eventb.core.predicate="¬sm_presence=appearance"/>
+        <org.eventb.core.prPred name="p127" org.eventb.core.predicate="¬security=web_design"/>
+        <org.eventb.core.prPred name="p47" org.eventb.core.predicate="¬ssl_health=performance"/>
+        <org.eventb.core.prPred name="p75" org.eventb.core.predicate="¬identity_clarity=domain_auth"/>
+        <org.eventb.core.prPred name="p87" org.eventb.core.predicate="¬domain_auth=usability"/>
+        <org.eventb.core.prPred name="p99" org.eventb.core.predicate="¬high=very_low"/>
+        <org.eventb.core.prPred name="p136" org.eventb.core.predicate="¬LV2=LV"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="MF={f⦂ℙ(ℤ×ℤ)·f∈ℤ → Q01 ∣ f}"/>
+        <org.eventb.core.prPred name="p49" org.eventb.core.predicate="¬ssl_health=appearance"/>
+        <org.eventb.core.prPred name="p46" org.eventb.core.predicate="¬ssl_health=search"/>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="collect_rule_t∈FIRING_STRENGTHS × LT → FIRING_STRENGTHS"/>
+        <org.eventb.core.prPred name="p33" org.eventb.core.predicate="LT={low,high,medium}"/>
+        <org.eventb.core.prPred name="p117" org.eventb.core.predicate="cred_very_low_mf∈MF"/>
+        <org.eventb.core.prPred name="p139" org.eventb.core.predicate="f∈MF">
+            <org.eventb.core.prIdent name="f" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p77" org.eventb.core.predicate="¬identity_clarity=performance"/>
+        <org.eventb.core.prPred name="p37" org.eventb.core.predicate="LV1={security,reputation,web_design,transparency}∧¬security=reputation∧¬security=web_design∧¬security=transparency∧¬reputation=web_design∧¬reputation=transparency∧¬web_design=transparency"/>
+        <org.eventb.core.prPred name="p52" org.eventb.core.predicate="¬header_impl=identity_clarity"/>
+        <org.eventb.core.prPred name="p41" org.eventb.core.predicate="¬ssl_health=customer_service"/>
+        <org.eventb.core.prPred name="p103" org.eventb.core.predicate="VARIABLES=ℤ × Q01 × LT"/>
+        <org.eventb.core.prPred name="p23" org.eventb.core.predicate="Q01=0 ‥ 10"/>
+        <org.eventb.core.prPred name="p24" org.eventb.core.predicate="Clip∈Q01 × ℙ1(Q01) → ℙ1(Q01)"/>
+        <org.eventb.core.prPred name="p63" org.eventb.core.predicate="¬customer_service=search"/>
+        <org.eventb.core.prPred name="p108" org.eventb.core.predicate="LV2⊂LV"/>
+        <org.eventb.core.prPred name="p115" org.eventb.core.predicate="∀x⦂ℙ(LT×ℤ),t⦂LT·x∈FIRING_STRENGTHS∧t∈LT⇒collect_rule_t(x ↦ t)=x ∖ {r⦂LT×ℤ·r∈x∧¬(prj1 ⦂ ℙ(LT×ℤ×LT))(r)=t ∣ r}"/>
+        <org.eventb.core.prPred name="p67" org.eventb.core.predicate="¬return_clarity=identity_clarity"/>
+        <org.eventb.core.prPred name="p143" org.eventb.core.predicate="apply_mf∈ℙ(ℤ × ℤ) × ℙ(ℤ) ⇸ ℙ(ℤ)"/>
+        <org.eventb.core.prPred name="p57" org.eventb.core.predicate="¬header_impl=usability"/>
+        <org.eventb.core.prPred name="p64" org.eventb.core.predicate="¬customer_service=performance"/>
+        <org.eventb.core.prPred name="p68" org.eventb.core.predicate="¬return_clarity=sm_presence"/>
+        <org.eventb.core.prPred name="p133" org.eventb.core.predicate="LV2≠LV"/>
+        <org.eventb.core.prPred name="p145" org.eventb.core.predicate="y0∈Q01⇒y0∈dom(f0)∧f0∈ℤ ⇸ ℤ">
+            <org.eventb.core.prIdent name="f0" org.eventb.core.type="ℙ(ℤ×ℤ)"/>
+            <org.eventb.core.prIdent name="y0" org.eventb.core.type="ℤ"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p104" org.eventb.core.predicate="MF=ℤ → Q01"/>
+        <org.eventb.core.prPred name="p35" org.eventb.core.predicate="¬low=medium"/>
+        <org.eventb.core.prPred name="p80" org.eventb.core.predicate="¬sm_presence=domain_auth"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL5:0"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.partitionRewrites"/>
+        <org.eventb.core.prReas name="r5" org.eventb.core.prRID="org.eventb.core.seqprover.conj:0"/>
+        <org.eventb.core.prReas name="r3" org.eventb.core.prRID="org.eventb.core.seqprover.allI"/>
+        <org.eventb.core.prReas name="r4" org.eventb.core.prRID="org.eventb.core.seqprover.impI"/>
+        <org.eventb.core.prReas name="r6" org.eventb.core.prRID="org.eventb.core.seqprover.eqL2:1"/>
+        <org.eventb.core.prReas name="r7" org.eventb.core.prRID="com.clearsy.atelierb.provers.core.externalML:1"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r8" org.eventb.core.prRID="org.eventb.core.seqprover.isFunGoal"/>
+    </org.eventb.core.prProof>
+</org.eventb.core.prFile>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.contextFile org.eventb.core.configuration="org.eventb.core.fwd;de.prob.symbolic.ctxBase" version="3">
+    <org.eventb.core.extendsContext name="'" org.eventb.core.target="FIS_Context_2"/>
+    <org.eventb.core.constant name="," org.eventb.core.comment="membership function very low credibility" org.eventb.core.identifier="cred_very_low_mf"/>
+    <org.eventb.core.constant name="-" org.eventb.core.comment="membership function low credibility" org.eventb.core.identifier="cred_low_mf"/>
+    <org.eventb.core.constant name="." org.eventb.core.comment="membership function medium credibility" org.eventb.core.identifier="cred_medium_mf"/>
+    <org.eventb.core.constant name="/" org.eventb.core.comment="membership function high credibility" org.eventb.core.identifier="cred_high_mf"/>
+    <org.eventb.core.constant de.prob.symbolic.symbolicAttribute="false" name="0" org.eventb.core.comment="membership function very high credibility" org.eventb.core.identifier="cred_very_high_mf"/>
+    <org.eventb.core.axiom name="1" org.eventb.core.label="axm1" org.eventb.core.predicate="cred_very_low_mf ∈ MF ∧&#10;cred_low_mf ∈ MF ∧&#10;cred_medium_mf ∈ MF ∧&#10;cred_high_mf ∈ MF ∧&#10;cred_very_high_mf ∈ MF"/>
+    <org.eventb.core.axiom name="2" org.eventb.core.label="axm2" org.eventb.core.predicate="very_high ∈ LT ∧&#10;very_low ∈ LT"/>
+    <org.eventb.core.constant de.prob.symbolic.symbolicAttribute="false" name="3" org.eventb.core.identifier="very_high"/>
+    <org.eventb.core.constant de.prob.symbolic.symbolicAttribute="false" name="4" org.eventb.core.identifier="very_low"/>
+    <org.eventb.core.axiom name="5" org.eventb.core.label="axm3" org.eventb.core.predicate="partition(LT,{low},{high},{medium},{very_high},{very_low})"/>
+</org.eventb.core.contextFile>

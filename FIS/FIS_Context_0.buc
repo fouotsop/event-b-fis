@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.contextFile org.eventb.core.comment="Defining fuzzy sets and membership functions" org.eventb.core.configuration="org.eventb.core.fwd;de.prob.symbolic.ctxBase" version="3">
+    <org.eventb.core.carrierSet name="'" org.eventb.core.comment="Linguistic variables" org.eventb.core.identifier="LV"/>
+    <org.eventb.core.carrierSet name="5" org.eventb.core.comment="Linguistic terms" org.eventb.core.identifier="LT"/>
+    <org.eventb.core.constant name="P" org.eventb.core.comment="abstract  set {0,100}, membership degree values" org.eventb.core.identifier="Q01"/>
+    <org.eventb.core.axiom name="Q" org.eventb.core.comment="membership degree values {0, . . . , 100}" org.eventb.core.label="axm1" org.eventb.core.predicate="Q01 = 0‥100"/>
+    <org.eventb.core.constant name="R" org.eventb.core.comment="instances of linguistic variables, a pair (Q01 X LT)" org.eventb.core.identifier="VARIABLES"/>
+    <org.eventb.core.axiom name="S" org.eventb.core.comment="set for instances of variables" org.eventb.core.label="axm2" org.eventb.core.predicate="VARIABLES = {x ∣ x ∈  ℤ×Q01×LT}"/>
+    <org.eventb.core.constant name="T" org.eventb.core.comment="Linguistic term low" org.eventb.core.identifier="low"/>
+    <org.eventb.core.constant name="U" org.eventb.core.comment="Linguistic  term high" org.eventb.core.identifier="high"/>
+    <org.eventb.core.constant name="V" org.eventb.core.comment="Linguistic term medium" org.eventb.core.identifier="medium"/>
+    <org.eventb.core.axiom name="W" org.eventb.core.comment="LT = {low,high,medium}" org.eventb.core.label="axm3" org.eventb.core.predicate="partition(LT,{low},{high},{medium})"/>
+    <org.eventb.core.constant name="X" org.eventb.core.comment="abstract set of membership functions" org.eventb.core.identifier="MF"/>
+    <org.eventb.core.axiom name="Y" org.eventb.core.comment="definition of a membership function" org.eventb.core.label="axm4" org.eventb.core.predicate="MF = {f ∣ f∈ℤ→Q01}"/>
+    <org.eventb.core.constant name="Z" org.eventb.core.comment="AND operator" org.eventb.core.identifier="And"/>
+    <org.eventb.core.constant name="[" org.eventb.core.comment="OR operator" org.eventb.core.identifier="Or"/>
+    <org.eventb.core.axiom name="\" org.eventb.core.label="axm5" org.eventb.core.predicate="And ∈ {f ∣ f∈Q01×Q01→Q01} ∧ Or ∈ {f ∣ f∈Q01×Q01→Q01}"/>
+    <org.eventb.core.axiom name="]" org.eventb.core.label="axm6" org.eventb.core.predicate="∀x,y,z·x∈Q01∧y∈Q01∧z∈Q01⇒And(0↦x)=0 ∧ And(And(x↦y)↦z)=And(x↦And(y↦z))"/>
+    <org.eventb.core.constant name="a" org.eventb.core.comment="Linguistic variables for main criteria, (security, reputation . . ." org.eventb.core.identifier="LV1"/>
+    <org.eventb.core.constant name="b" org.eventb.core.comment="Linguistic varaibles for sub-criteria (ssl health, performance . . . ." org.eventb.core.identifier="LV2"/>
+    <org.eventb.core.axiom name="c" org.eventb.core.label="axm7" org.eventb.core.predicate="LV1 ⊂ LV ∧ LV2 ⊂ LV"/>
+    <org.eventb.core.constant name="g" org.eventb.core.comment="membership function low" org.eventb.core.identifier="low_mf"/>
+    <org.eventb.core.axiom name="h" org.eventb.core.label="axm8" org.eventb.core.predicate="low_mf ∈ MF ∧ medium_mf ∈ MF ∧ high_mf ∈ MF"/>
+    <org.eventb.core.constant name="i" org.eventb.core.comment="membership function medium" org.eventb.core.identifier="medium_mf"/>
+    <org.eventb.core.constant name="m" org.eventb.core.comment="membership function high" org.eventb.core.identifier="high_mf"/>
+    <org.eventb.core.axiom name="n" org.eventb.core.label="axm9" org.eventb.core.predicate="∀x,y,z·x∈Q01∧y∈Q01∧z∈Q01⇒ Or(100↦x)=100 ∧ Or(Or(x↦y)↦z)=Or(x↦Or(y↦z))"/>
+</org.eventb.core.contextFile>

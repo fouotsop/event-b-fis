@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.theory.core.theoryRoot org.eventb.core.configuration="org.eventb.theory.core.thy">
+    <org.eventb.theory.core.typeParameter name="'" org.eventb.core.comment="the universe of discourse" org.eventb.core.identifier="U"/>
+    <org.eventb.theory.core.datatypeDefinition name="(" org.eventb.core.identifier="fis">
+        <org.eventb.theory.core.typeArgument name="'" org.eventb.theory.core.givenType="U"/>
+        <org.eventb.theory.core.datatypeConstructor name="(" org.eventb.core.identifier="fisc"/>
+    </org.eventb.theory.core.datatypeDefinition>
+    <org.eventb.theory.core.typeParameter name=")" org.eventb.core.identifier="Q01"/>
+    <org.eventb.theory.core.typeParameter name="*" org.eventb.core.identifier="LT"/>
+    <org.eventb.theory.core.typeParameter name="+" org.eventb.core.identifier="LV"/>
+</org.eventb.theory.core.theoryRoot>

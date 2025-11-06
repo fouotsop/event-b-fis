@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.theory.core.scTheoryRoot org.eventb.core.accurate="true" org.eventb.core.configuration="org.eventb.theory.core.thy" org.eventb.core.source="/FIS/FIS_THEORY.tuf">
+    <org.eventb.theory.core.scTypeParameter name="U" org.eventb.core.source="/FIS/FIS_THEORY.tuf|org.eventb.theory.core.theoryRoot#FIS_THEORY|org.eventb.theory.core.typeParameter#'" org.eventb.core.type="ℙ(U)"/>
+    <org.eventb.theory.core.scTypeParameter name="LT" org.eventb.core.source="/FIS/FIS_THEORY.tuf|org.eventb.theory.core.theoryRoot#FIS_THEORY|org.eventb.theory.core.typeParameter#*" org.eventb.core.type="ℙ(LT)"/>
+    <org.eventb.theory.core.scTypeParameter name="LV" org.eventb.core.source="/FIS/FIS_THEORY.tuf|org.eventb.theory.core.theoryRoot#FIS_THEORY|org.eventb.theory.core.typeParameter#+" org.eventb.core.type="ℙ(LV)"/>
+    <org.eventb.theory.core.scTypeParameter name="Q01" org.eventb.core.source="/FIS/FIS_THEORY.tuf|org.eventb.theory.core.theoryRoot#FIS_THEORY|org.eventb.theory.core.typeParameter#)" org.eventb.core.type="ℙ(Q01)"/>
+    <org.eventb.theory.core.scDatatypeDefinition name="fis" org.eventb.core.source="/FIS/FIS_THEORY.tuf|org.eventb.theory.core.theoryRoot#FIS_THEORY|org.eventb.theory.core.datatypeDefinition#(" org.eventb.theory.core.hasError="false">
+        <org.eventb.theory.core.scTypeArgument name="U" org.eventb.core.source="/FIS/FIS_THEORY.tuf|org.eventb.theory.core.theoryRoot#FIS_THEORY|org.eventb.theory.core.datatypeDefinition#(|org.eventb.theory.core.typeArgument#'" org.eventb.theory.core.givenType="U"/>
+        <org.eventb.theory.core.scDatatypeConstructor name="fisc" org.eventb.core.source="/FIS/FIS_THEORY.tuf|org.eventb.theory.core.theoryRoot#FIS_THEORY|org.eventb.theory.core.datatypeDefinition#(|org.eventb.theory.core.datatypeConstructor#("/>
+    </org.eventb.theory.core.scDatatypeDefinition>
+</org.eventb.theory.core.scTheoryRoot>

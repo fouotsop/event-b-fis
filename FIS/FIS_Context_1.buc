@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.contextFile org.eventb.core.comment="Extending with linguistic variables use to characterize e-commerce website credibility" org.eventb.core.configuration="org.eventb.core.fwd" version="3">
+    <org.eventb.core.extendsContext name="'" org.eventb.core.target="FIS_Context_0"/>
+    <org.eventb.core.constant name="(" org.eventb.core.identifier="credibility"/>
+    <org.eventb.core.constant name=")" org.eventb.core.identifier="security"/>
+    <org.eventb.core.constant name="*" org.eventb.core.identifier="reputation"/>
+    <org.eventb.core.constant name="+" org.eventb.core.identifier="web_design"/>
+    <org.eventb.core.axiom name="," org.eventb.core.label="axm1" org.eventb.core.predicate="partition(LV1,{security},{reputation},{web_design},{transparency}) ∧ credibility ∈ LV"/>
+    <org.eventb.core.constant name="-" org.eventb.core.identifier="transparency"/>
+    <org.eventb.core.constant name="." org.eventb.core.identifier="ssl_health"/>
+    <org.eventb.core.constant name="/" org.eventb.core.identifier="header_impl"/>
+    <org.eventb.core.axiom name="0" org.eventb.core.label="axm2" org.eventb.core.predicate="partition(LV2,{ssl_health},{header_impl},{customer_service},{return_clarity},{identity_clarity},&#10;{sm_presence},{domain_auth},{search},{performance},{usability},{appearance})"/>
+    <org.eventb.core.constant name="2" org.eventb.core.identifier="customer_service"/>
+    <org.eventb.core.constant name="3" org.eventb.core.identifier="return_clarity"/>
+    <org.eventb.core.constant name="4" org.eventb.core.identifier="identity_clarity"/>
+    <org.eventb.core.constant name="5" org.eventb.core.identifier="sm_presence"/>
+    <org.eventb.core.constant name="6" org.eventb.core.identifier="domain_auth"/>
+    <org.eventb.core.constant name="7" org.eventb.core.identifier="search"/>
+    <org.eventb.core.constant name="8" org.eventb.core.identifier="performance"/>
+    <org.eventb.core.constant name="9" org.eventb.core.identifier="usability"/>
+    <org.eventb.core.constant name=":" org.eventb.core.identifier="appearance"/>
+</org.eventb.core.contextFile>

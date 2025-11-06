@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.machineFile org.eventb.core.configuration="org.eventb.core.fwd" version="5">
+    <org.eventb.core.event name="'" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="INITIALISATION">
+        <org.eventb.core.action name="'" org.eventb.core.assignment="TOTAL_RULES ≔ 12" org.eventb.core.comment="the total number of fuzzy rules to be fired" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="var_sec ≔ 0↦0↦high" org.eventb.core.comment="initialise all variables to high to trigger rule 1" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="var_rep ≔ 0↦0↦high" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="var_trans ≔ 0↦0↦high" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_des ≔ 0↦0↦high" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_cred ≔ 0↦0↦low" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="firing_strengths≔∅" org.eventb.core.label="act7"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="rs_very_low ≔ 0" org.eventb.core.label="act8"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="rs_low ≔ 0" org.eventb.core.label="act9"/>
+        <org.eventb.core.action name="0" org.eventb.core.assignment="rs_medium ≔ 0" org.eventb.core.label="act10"/>
+        <org.eventb.core.action name="1" org.eventb.core.assignment="rs_high ≔ 0" org.eventb.core.label="act11"/>
+        <org.eventb.core.action name="2" org.eventb.core.assignment="rs_very_high ≔ 0" org.eventb.core.label="act12"/>
+        <org.eventb.core.action name="3" org.eventb.core.assignment="aggregated ≔ FALSE" org.eventb.core.label="act13"/>
+        <org.eventb.core.action name="4" org.eventb.core.assignment="strengths_very_low ≔ ∅" org.eventb.core.label="act14"/>
+        <org.eventb.core.action name="5" org.eventb.core.assignment="strengths_low ≔ ∅" org.eventb.core.label="act15"/>
+        <org.eventb.core.action name="6" org.eventb.core.assignment="strengths_medium ≔ ∅" org.eventb.core.label="act16"/>
+        <org.eventb.core.action name="7" org.eventb.core.assignment="strengths_high ≔ ∅" org.eventb.core.label="act17"/>
+        <org.eventb.core.action name="8" org.eventb.core.assignment="strengths_very_high ≔ ∅" org.eventb.core.label="act18"/>
+        <org.eventb.core.action name="9" org.eventb.core.assignment="all_rules_fired ≔ FALSE" org.eventb.core.label="act19"/>
+    </org.eventb.core.event>
+    <org.eventb.core.seesContext name="(" org.eventb.core.target="FIS_Context_20"/>
+    <org.eventb.core.variable name=")" org.eventb.core.comment="instance variable security according to rule 5" org.eventb.core.identifier="var_sec"/>
+    <org.eventb.core.variable name="*" org.eventb.core.comment="instance variable reputation" org.eventb.core.identifier="var_rep"/>
+    <org.eventb.core.variable name="+" org.eventb.core.comment="instance varaible transparency" org.eventb.core.identifier="var_trans"/>
+    <org.eventb.core.variable name="," org.eventb.core.comment="instance variable webdesign and ux" org.eventb.core.identifier="var_des"/>
+    <org.eventb.core.invariant name="-" org.eventb.core.comment="inv1 to inv6 type checking" org.eventb.core.label="inv1" org.eventb.core.predicate="var_sec ∈ VARIABLES ∧&#10;var_rep ∈ VARIABLES ∧&#10;var_trans ∈ VARIABLES ∧&#10;var_des ∈ VARIABLES ∧&#10;var_cred ∈ VARIABLES"/>
+    <org.eventb.core.variable name="." org.eventb.core.comment="total number of rules to be fired (12) necessary in varian expression" org.eventb.core.identifier="TOTAL_RULES"/>
+    <org.eventb.core.variant name="/" org.eventb.core.expression="TOTAL_RULES" org.eventb.core.label="vrn1"/>
+    <org.eventb.core.event name="0" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r1">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_sec) = high ∧&#10;prj2(var_trans) = high ∧&#10;prj2(var_rep) = high ∧&#10;prj2(var_des) = high"/>
+        <org.eventb.core.parameter name=")" org.eventb.core.comment="security score obtained from FIS security" org.eventb.core.identifier="prm_sec"/>
+        <org.eventb.core.parameter name="*" org.eventb.core.comment="transparency score obtained from FIS transparency" org.eventb.core.identifier="prm_trans"/>
+        <org.eventb.core.parameter name="+" org.eventb.core.comment="reputation score obtained from FIS reputation" org.eventb.core.identifier="prm_rep"/>
+        <org.eventb.core.parameter name="," org.eventb.core.comment="web-design and UX score obtained from FIS web-design and UX" org.eventb.core.identifier="prm_des"/>
+        <org.eventb.core.guard name="-" org.eventb.core.label="grd2" org.eventb.core.predicate="prm_sec ∈ ℤ ∧&#10;prm_trans ∈ ℤ ∧&#10;prm_rep ∈ ℤ ∧&#10;prm_des ∈ ℤ"/>
+        <org.eventb.core.guard name="." org.eventb.core.label="grd3" org.eventb.core.predicate="TOTAL_RULES ≥ &#9;1"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.comment="decrease the variant" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="0" org.eventb.core.assignment="var_cred ≔ prj1(var_cred)↦very_high" org.eventb.core.comment="update the credibility value as per the consequent of rule 1" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="1" org.eventb.core.assignment="var_sec≔prm_sec↦high_mf(prm_sec)↦high" org.eventb.core.comment="calculate membership degree and update linguistic term to fire&#10;next event (fire next rule)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="2" org.eventb.core.assignment="var_trans≔prm_trans↦high_mf(prm_trans)↦high" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="3" org.eventb.core.assignment="var_rep≔prm_rep↦high_mf(prm_rep)↦medium" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="4" org.eventb.core.assignment="var_des≔prm_des↦high_mf(prm_des)↦medium" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="5" org.eventb.core.assignment="firing_strengths≔firing_strengths ∪ {prj2(var_cred)↦And(&#10;And(prj2(prj1(var_sec))↦prj2(prj1(var_trans)))↦&#10;And(prj2(prj1(var_rep))↦prj2(prj1(var_des))))}" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.invariant name="1" org.eventb.core.label="inv2" org.eventb.core.predicate="TOTAL_RULES ∈ ℕ"/>
+    <org.eventb.core.variable name="2" org.eventb.core.comment="variable that holds the firing strengths of this FIS according to rule 6" org.eventb.core.identifier="firing_strengths"/>
+    <org.eventb.core.variable name="3" org.eventb.core.comment="variables that hold aggregated collected rule strenghts per linguistic term according to rule 8" org.eventb.core.identifier="rs_very_low"/>
+    <org.eventb.core.variable name="4" org.eventb.core.identifier="rs_low"/>
+    <org.eventb.core.variable name="5" org.eventb.core.identifier="rs_medium"/>
+    <org.eventb.core.variable name="6" org.eventb.core.identifier="rs_high"/>
+    <org.eventb.core.variable name="7" org.eventb.core.identifier="rs_very_high"/>
+    <org.eventb.core.variable name="8" org.eventb.core.comment="boolean variable that checks if all rules are fired" org.eventb.core.identifier="all_rules_fired"/>
+    <org.eventb.core.variable name="9" org.eventb.core.comment="checks if aggregation is done" org.eventb.core.identifier="aggregated"/>
+    <org.eventb.core.variable name=":" org.eventb.core.comment="collected rules strengths per linguistic term" org.eventb.core.identifier="strengths_very_low"/>
+    <org.eventb.core.variable name=";" org.eventb.core.identifier="strengths_low"/>
+    <org.eventb.core.variable name="=" org.eventb.core.identifier="strengths_medium"/>
+    <org.eventb.core.variable name="&gt;" org.eventb.core.identifier="strengths_high"/>
+    <org.eventb.core.variable name="?" org.eventb.core.identifier="strengths_very_high"/>
+    <org.eventb.core.invariant name="@" org.eventb.core.label="inv3" org.eventb.core.predicate="firing_strengths ∈  FIRING_STRENGTHS"/>
+    <org.eventb.core.invariant name="A" org.eventb.core.label="inv4" org.eventb.core.predicate="rs_very_low ∈ Q01 ∧ rs_low ∈ Q01 ∧ rs_medium ∈ Q01 ∧ rs_high ∈ Q01 ∧ rs_very_high ∈ Q01"/>
+    <org.eventb.core.invariant name="B" org.eventb.core.label="inv5" org.eventb.core.predicate="all_rules_fired ∈ BOOL ∧ aggregated ∈ BOOL"/>
+    <org.eventb.core.invariant name="C" org.eventb.core.label="inv6" org.eventb.core.predicate="strengths_very_low ∈ ℙ(Q01) ∧&#10;strengths_low ∈ ℙ(Q01) ∧&#10;strengths_medium ∈ ℙ(Q01) ∧&#10;strengths_high ∈ ℙ(Q01) ∧&#10;strengths_very_high ∈ ℙ(Q01)"/>
+    <org.eventb.core.invariant name="D" org.eventb.core.comment="&#10;&#10;&#10;&#10;&#10;always eventually an event is fired" org.eventb.core.label="DELF" org.eventb.core.predicate="TOTAL_RULES ∈ ℕ ⇒ (&#10;(prj2(var_sec) = high ∧&#10;prj2(var_rep) = high ∧(&#10;prj2(var_trans) = medium ∨&#10;prj2(var_des) = medium )) ∨ &#10;(prj2(var_sec) = high ∧&#10;prj2(var_trans) = high ∧&#10;prj2(var_rep) = high ∧&#10;prj2(var_des) = high) ∨&#10;(prj2(var_sec) = low ∧&#10;prj2(var_rep) = low) ∨ &#10;(prj2(var_des) = high ∧&#10;prj2(var_rep) = medium ∧&#10;prj2(var_trans) = medium) ∨&#10;(prj2(var_trans) = low ∧&#10;prj2(var_sec) = high) ∨&#10;(prj2(var_sec) = medium ∧&#10;prj2(var_rep) = medium ∧&#10;prj2(var_trans) = medium ∧&#10;prj2(var_des) = medium) ∨ &#10;(prj2(var_sec) = high ∧&#10;prj2(var_rep) = high ∧&#10;prj2(var_trans) = low ∧&#10;prj2(var_des) = low) ∨&#10;(prj2(var_sec) = low ∧&#10;prj2(var_rep) = high ∧&#10;prj2(var_trans) = high) ∨&#10;(prj2(var_sec) = low ∧&#10;prj2(var_rep) = low ∧&#10;prj2(var_trans) = low ∧&#10;prj2(var_des) = low) ∨&#10;(prj2(var_sec) = high ∧&#10;prj2(var_rep) = medium ∧&#10;prj2(var_trans) = medium ∧&#10;prj2(var_des) = high) ∨&#10;(prj2(var_sec) = high ∧&#10;prj2(var_des) = high ∧&#10;prj2(var_rep) = medium) ∨&#10;(prj2(var_sec)=medium ∧&#10;prj2(var_rep)=medium ∧&#10;prj2(var_trans)=high) ∨&#10;( (all_rules_fired = TRUE ∧ firing_strengths ≠ ∅) ∧ (collect_rule_t(firing_strengths↦very_low) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦low) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦medium) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦high) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦very_high) ≠ ∅)) ∨&#10;((all_rules_fired = TRUE ∧ firing_strengths = ∅ ∧ aggregated = FALSE) ∨ (strengths_low ≠ ∅ ∧&#10;strengths_medium ≠ ∅ ∧&#10;strengths_high ≠ ∅ ∧&#10;strengths_very_high ≠ ∅ ∧&#10;strengths_very_low ≠ ∅)) ∨ &#10;(aggregated = TRUE)&#10;&#10;)"/>
+    <org.eventb.core.variable name="E" org.eventb.core.comment="instance variable credibility according to rule 5" org.eventb.core.identifier="var_cred"/>
+    <org.eventb.core.event name="F" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r2">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_sec) = high ∧&#10;prj2(var_rep) = high ∧(&#10;prj2(var_trans) = medium ∨&#10;prj2(var_des) = medium )"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="var_cred ≔ prj1(var_cred)↦high" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔prj1(prj1(var_sec))↦high_mf(prj1(prj1(var_sec)))↦low" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_trans≔prj1(prj1(var_trans))↦high_mf(prj1(prj1(var_trans)))↦low" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_rep≔prj1(prj1(var_rep))↦medium_mf(prj1(prj1(var_rep)))↦prj2(var_rep)" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="var_des≔prj1(prj1(var_des))↦medium_mf(prj1(prj1(var_des)))↦prj2(var_des)" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="firing_strengths≔firing_strengths ∪ {prj2(var_cred)↦And(&#10;And(prj2(prj1(var_sec))↦prj2(prj1(var_trans)))↦&#10;Or(prj2(prj1(var_rep))↦prj2(prj1(var_des))))}" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="G" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r3">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_sec) = low ∧&#10;prj2(var_rep) = low"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="var_cred ≔ prj1(var_cred)↦low" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔prj1(prj1(var_sec))↦low_mf(prj1(prj1(var_sec)))↦prj2(var_sec)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_rep≔prj1(prj1(var_rep))↦low_mf(prj1(prj1(var_rep)))↦medium" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_trans≔prj1(var_trans)↦medium" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="var_des≔prj1(var_des)↦high" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="0" org.eventb.core.assignment="firing_strengths≔firing_strengths ∪ {prj2(var_cred)↦ &#10;Or(prj2(prj1(var_sec))↦prj2(prj1(var_rep)))}" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="H" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r4">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_des) = high ∧&#10;prj2(var_rep) = medium ∧&#10;prj2(var_trans) = medium"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="var_cred ≔ prj1(var_cred)↦low" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="var_sec≔prj1(var_sec)↦high" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_rep≔prj1(prj1(var_rep))↦medium_mf(prj1(prj1(var_rep)))↦prj2(var_rep)" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_trans≔prj1(prj1(var_trans))↦medium_mf(prj1(prj1(var_trans)))↦low" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_des≔prj1(prj1(var_des))↦high_mf(prj1(prj1(var_des)))↦prj2(var_des)" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {prj2(var_cred)↦And(&#10;prj2(prj1(var_des))↦Or(prj2(prj1(var_trans))↦prj2(prj1(var_rep))) )}" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="I" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r5">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_trans) = low ∧&#10;prj2(var_sec) = high"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="var_cred ≔ prj1(var_cred)↦medium" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="var_sec ≔ prj1(prj1(var_sec))↦high_mf(prj1(prj1(var_sec)))↦medium" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_trans≔prj1(prj1(var_trans))↦low_mf(prj1(prj1(var_trans)))↦medium" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_rep≔prj1(var_rep)↦medium" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_des≔prj1(var_des)↦medium" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {prj2(var_cred)↦And(&#10;prj2(prj1(var_sec))↦prj2(prj1(var_trans)))}" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="J" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r6">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_sec) = medium ∧&#10;prj2(var_rep) = medium ∧&#10;prj2(var_trans) = medium ∧&#10;prj2(var_des) = medium"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="var_cred ≔ prj1(var_cred)↦medium" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔ prj1(prj1(var_sec))↦medium_mf(prj1(prj1(var_sec)))↦high" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_rep≔ prj1(prj1(var_rep))↦medium_mf(prj1(prj1(var_rep)))↦high" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_trans≔ prj1(prj1(var_trans))↦medium_mf(prj1(prj1(var_rep)))↦low" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="var_des≔ prj1(prj1(var_des))↦medium_mf(prj1(prj1(var_des)))↦low" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {prj2(var_cred)↦And(&#10;And(prj2(prj1(var_sec))↦prj2(prj1(var_trans)))↦&#10;And(prj2(prj1(var_rep))↦prj2(prj1(var_des))))}" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="K" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r7">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_sec) = high ∧&#10;prj2(var_rep) = high ∧&#10;prj2(var_trans) = low ∧&#10;prj2(var_des) = low"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="var_cred ≔ prj1(var_cred)↦medium" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔ prj1(prj1(var_sec))↦high_mf(prj1(prj1(var_sec)))↦low" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_rep≔ prj1(prj1(var_rep))↦high_mf(prj1(prj1(var_rep)))↦high" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_trans≔ prj1(prj1(var_trans))↦low_mf(prj1(prj1(var_trans)))↦high" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="var_des≔ prj1(prj1(var_des))↦low_mf(prj1(prj1(var_des)))↦prj2(var_des)" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {prj2(var_cred)↦And(&#10;And(prj2(prj1(var_sec))↦prj2(prj1(var_rep)))↦&#10;Or(prj2(prj1(var_trans))↦prj2(prj1(var_des))))}" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="L" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r8">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_sec) = low ∧&#10;prj2(var_rep) = high ∧&#10;prj2(var_trans) = high"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="var_cred ≔ prj1(var_cred)↦low" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔prj1(prj1(var_sec))↦low_mf(prj1(prj1(var_sec)))↦low" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_rep≔prj1(prj1(var_rep))↦high_mf(prj1(prj1(var_rep)))↦low" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_trans≔prj1(prj1(var_trans))↦high_mf(prj1(prj1(var_trans)))↦low" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="var_des≔prj1(var_des)↦low" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {prj2(var_cred)↦And(&#10;prj2(prj1(var_sec))↦Or(prj2(prj1(var_trans))↦prj2(prj1(var_rep))) )}" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="M" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r9">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_sec) = low ∧&#10;prj2(var_rep) = low ∧&#10;prj2(var_trans) = low ∧&#10;prj2(var_des) = low"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="var_cred ≔ prj1(var_cred)↦very_low" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔prj1(prj1(var_sec))↦low_mf(prj1(prj1(var_sec)))↦high" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_rep≔prj1(prj1(var_rep))↦low_mf(prj1(prj1(var_rep)))↦medium" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_des≔prj1(prj1(var_des))↦low_mf(prj1(prj1(var_des)))↦high" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="var_trans≔prj1(prj1(var_trans))↦low_mf(prj1(prj1(var_trans)))↦medium" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {prj2(var_cred)↦And(&#10;And(prj2(prj1(var_sec))↦prj2(prj1(var_trans)))↦&#10;And(prj2(prj1(var_rep))↦prj2(prj1(var_des))))}" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="N" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r10">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_sec) = high ∧&#10;prj2(var_rep) = medium ∧&#10;prj2(var_trans) = medium ∧&#10;prj2(var_des) = high"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="var_cred≔prj1(var_cred)↦medium" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔prj1(prj1(var_sec))↦high_mf(prj1(prj1(var_sec)))↦high" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_rep≔prj1(prj1(var_rep))↦medium_mf(prj1(prj1(var_rep)))↦medium" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_des≔prj1(prj1(var_des))↦high_mf(prj1(prj1(var_des)))↦high" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="var_trans≔prj1(prj1(var_trans))↦medium_mf(prj1(prj1(var_trans)))↦prj2(var_trans)" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {prj2(var_cred)↦And(&#10;And(prj2(prj1(var_sec))↦prj2(prj1(var_trans)))↦&#10;And(prj2(prj1(var_rep))↦prj2(prj1(var_des))))}" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="O" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r11">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_sec) = high ∧&#10;prj2(var_des) = high ∧&#10;prj2(var_rep) = medium"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="var_cred ≔ prj1(var_cred)↦high" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔prj1(prj1(var_sec))↦high_mf(prj1(prj1(var_sec)))↦medium" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_rep≔prj1(prj1(var_rep))↦medium_mf(prj1(prj1(var_rep)))↦medium" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_trans≔prj1(var_trans)↦high" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="var_des≔prj1(prj1(var_des))↦high_mf(prj1(prj1(var_des)))↦prj2(var_des)" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {prj2(var_cred)↦And(&#10;prj2(prj1(var_sec))↦&#10;And(prj2(prj1(var_rep))↦prj2(prj1(var_des))))}" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="P" org.eventb.core.convergence="1" org.eventb.core.extended="false" org.eventb.core.label="fire_r12">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="prj2(var_sec)=medium ∧&#10;prj2(var_rep)=medium ∧&#10;prj2(var_trans)=high"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd2" org.eventb.core.predicate="TOTAL_RULES ≥ 1"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="TOTAL_RULES ≔ TOTAL_RULES − 1" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="var_cred ≔ prj1(var_cred)↦medium" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="var_sec≔prj1(prj1(var_sec))↦medium_mf(prj1(prj1(var_sec)))↦prj2(var_sec)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="var_rep≔prj1(prj1(var_rep))↦medium_mf(prj1(prj1(var_rep)))↦prj2(var_rep)" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="var_trans≔prj1(prj1(var_trans))↦high_mf(prj1(prj1(var_trans)))↦prj2(var_trans)" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ firing_strengths ∪ {prj2(var_cred)↦And(&#10;prj2(prj1(var_trans))↦&#10;Or(prj2(prj1(var_sec))↦prj2(prj1(var_rep))))}" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="/" org.eventb.core.assignment="all_rules_fired ≔ TRUE" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="Q" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="collect_strengths">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="all_rules_fired = TRUE ∧ firing_strengths ≠ ∅"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd2" org.eventb.core.predicate="collect_rule_t(firing_strengths↦very_low) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦low) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦medium) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦high) ≠ ∅ ∧&#10;collect_rule_t(firing_strengths↦very_high) ≠ ∅"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="strengths_low ≔ {prj2(x) ∣ x ∈  collect_rule_t(firing_strengths↦low)}" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="strengths_medium ≔ {prj2(x) ∣ x ∈  collect_rule_t(firing_strengths↦medium)}" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="strengths_high ≔ {prj2(x) ∣ x ∈  collect_rule_t(firing_strengths↦high)}" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="strengths_very_high ≔ {prj2(x) ∣ x ∈  collect_rule_t(firing_strengths↦very_high)}" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="strengths_very_low ≔ {prj2(x) ∣ x ∈  collect_rule_t(firing_strengths↦very_low)}" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="firing_strengths ≔ ∅" org.eventb.core.label="act6"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="R" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="aggregate">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="all_rules_fired = TRUE ∧ firing_strengths = ∅ ∧ aggregated = FALSE"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd2" org.eventb.core.predicate="strengths_low ≠ ∅ ∧&#10;strengths_medium ≠ ∅ ∧&#10;strengths_high ≠ ∅ ∧&#10;strengths_very_high ≠ ∅ ∧&#10;strengths_very_low ≠ ∅"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="rs_low ≔ aggregate(strengths_low)" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="rs_very_low ≔ aggregate(strengths_very_low)" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="rs_medium ≔ aggregate(strengths_medium)" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="rs_high ≔ aggregate(strengths_high)" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="rs_very_high ≔ aggregate(strengths_very_high)" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="." org.eventb.core.assignment="aggregated ≔ TRUE" org.eventb.core.label="act6"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="S" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="defuzzify">
+        <org.eventb.core.guard name="'" org.eventb.core.label="grd1" org.eventb.core.predicate="aggregated = TRUE"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="var_cred ≔ (defuzzify(Q01↦ &#10;Clip(rs_low↦0‥20) ∪ &#10;Clip(rs_medium↦20‥40) ∪ &#10;Clip(rs_high↦30‥60) ∪&#10;Clip(rs_high↦50‥90 ) ∪&#10;Clip(rs_high↦90‥100 )&#10;&#10;&#10;)↦0↦prj2(var_cred))" org.eventb.core.label="act1"/>
+    </org.eventb.core.event>
+</org.eventb.core.machineFile>

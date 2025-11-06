@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.contextFile org.eventb.core.comment="Definition rules strengths, clipping and defuzzification functions" org.eventb.core.configuration="org.eventb.core.fwd" version="3">
+    <org.eventb.core.extendsContext name="'" org.eventb.core.target="FIS_Context_1"/>
+    <org.eventb.core.axiom name="(" org.eventb.core.comment="And(x,y) = min(x,y)" org.eventb.core.label="axm1" org.eventb.core.predicate="∀x,y·x∈Q01 ∧ y∈Q01⇒(And(x↦y) = x ⇔ x≤y)"/>
+    <org.eventb.core.axiom name=")" org.eventb.core.comment="Or(x,y) = max(x,y)" org.eventb.core.label="axm2" org.eventb.core.predicate="∀x,y·x∈Q01 ∧ y∈Q01 ⇒ (Or(x↦y) = x ⇔ x≥y)"/>
+    <org.eventb.core.constant name="*" org.eventb.core.identifier="FIRING_STRENGTHS"/>
+    <org.eventb.core.axiom name="+" org.eventb.core.comment="a set of rule strengths" org.eventb.core.label="axm3" org.eventb.core.predicate="FIRING_STRENGTHS = {r ∣ r ∈ ℙ(LT×Q01)}"/>
+    <org.eventb.core.constant name="," org.eventb.core.comment="clipping function for rules consequents" org.eventb.core.identifier="clip"/>
+    <org.eventb.core.axiom name="-" org.eventb.core.label="axm4" org.eventb.core.predicate="clip ∈ Q01 × Q01 → Q01 ∧ (∀x,y·x∈Q01 ∧ y ∈ Q01 ⇒ ( (clip(x↦y)=x ⇔ x≥y) ∨ (clip(x↦y)=y ⇔ y≥x)) )"/>
+    <org.eventb.core.constant name="." org.eventb.core.comment="aggregation functions for each fired rules" org.eventb.core.identifier="aggregate"/>
+    <org.eventb.core.axiom name="/" org.eventb.core.label="axm5" org.eventb.core.predicate="aggregate ∈ ℙ1(Q01) → Q01"/>
+    <org.eventb.core.constant name="0" org.eventb.core.comment="defuzzification algorithm" org.eventb.core.identifier="defuzzify"/>
+    <org.eventb.core.axiom name="1" org.eventb.core.label="axm6" org.eventb.core.predicate="defuzzify ∈ ℙ1(Q01) × ℙ1(Q01) → ℕ"/>
+    <org.eventb.core.constant name="3" org.eventb.core.comment="sum of elements of a subset of ℕ" org.eventb.core.identifier="sum"/>
+    <org.eventb.core.axiom name="4" org.eventb.core.comment="sum of elements of non empty sets" org.eventb.core.label="axm7" org.eventb.core.predicate="sum ∈ ℙ1(ℕ) ∪ ℙ1(Q01) → ℕ"/>
+    <org.eventb.core.constant name="5" org.eventb.core.comment="product elements from " org.eventb.core.identifier="Prd"/>
+    <org.eventb.core.axiom name="6" org.eventb.core.comment="Product function" org.eventb.core.label="axm8" org.eventb.core.predicate="Prd ∈ ℙ1(Q01) × ℙ1(Q01) → ℙ1(ℕ)"/>
+    <org.eventb.core.constant name="8" org.eventb.core.comment="clip applied to a set for aggregation" org.eventb.core.identifier="Clip"/>
+    <org.eventb.core.axiom name=":" org.eventb.core.label="axm9" org.eventb.core.predicate="Clip ∈ Q01 × ℙ1(Q01) → ℙ1(Q01)"/>
+    <org.eventb.core.axiom name=";" org.eventb.core.label="axm10" org.eventb.core.predicate="∀x,y·x∈ℙ1(Q01) ∧ y ∈ ℙ1(Q01) ⇒ (Prd(x↦y) ∈ ℙ1(ℕ) ⇔ card(x) = card(y))"/>
+    <org.eventb.core.axiom name="=" org.eventb.core.label="axm11" org.eventb.core.predicate="dom(defuzzify) = {xy ∣ prj1(xy)∈ℙ1(Q01) ∧ prj2(xy)∈ℙ1(Q01) ∧ card(prj1(xy)) = card(prj2(xy))}"/>
+    <org.eventb.core.constant name="&gt;" org.eventb.core.comment="collect rules strengths with term t from a set " org.eventb.core.identifier="collect_rule_t"/>
+    <org.eventb.core.axiom name="?" org.eventb.core.label="axm12" org.eventb.core.predicate="collect_rule_t ∈ FIRING_STRENGTHS × LT → FIRING_STRENGTHS "/>
+    <org.eventb.core.axiom name="@" org.eventb.core.label="axm13" org.eventb.core.predicate="∀x,t·x∈FIRING_STRENGTHS ∧ t∈LT ⇒ collect_rule_t(x↦t) = x ∖ {r ∣ r ∈ x ∧ prj1(r) ≠ t}"/>
+    <org.eventb.core.axiom name="A" org.eventb.core.label="axm14" org.eventb.core.predicate="dom(sum) = {x ∣ x∈ℙ1(ℕ) ∨ x∈ℙ1(Q01)}"/>
+    <org.eventb.core.axiom name="B" org.eventb.core.comment="defuzzification function" org.eventb.core.label="axm15" org.eventb.core.predicate="∀x,y·x∈ℙ1(Q01) ∧ y∈ℙ1(Q01) ⇒ (&#10; sum(y) &gt; 0 ⇒ defuzzify(x↦y) = sum(Prd(x↦y)) ÷ sum(y)&#10;) ∧ (&#10;sum(y) = 0 ⇒ defuzzify(x↦y) = (max(x) + min(x)) ÷ 2)"/>
+    <org.eventb.core.axiom name="C" org.eventb.core.label="axm16" org.eventb.core.predicate="dom(aggregate) = {x ∣ x⊆Q01 ∧ x≠∅}"/>
+    <org.eventb.core.axiom name="D" org.eventb.core.label="axm17" org.eventb.core.predicate="∀x·x∈dom(aggregate) ⇒ aggregate(x) = max(x)"/>
+</org.eventb.core.contextFile>

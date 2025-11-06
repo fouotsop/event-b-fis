@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.prFile version="1">
+    <org.eventb.core.prProof name="INITIALISATION/inv1/INV" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3" org.eventb.core.prSets="LT,LV,Q01">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p26">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p5"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p6" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p7"/>
+                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p8" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p9,p10"/>
+                <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p2" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p11,p12,p13"/>
+                <org.eventb.core.prHypAction name="REWRITE4" org.eventb.core.prHidden="p1" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p14,p15,p16,p17,p18"/>
+                <org.eventb.core.prHypAction name="REWRITE5" org.eventb.core.prHidden="p19" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20,p21"/>
+                <org.eventb.core.prHypAction name="REWRITE6" org.eventb.core.prHidden="p3" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p22,p23"/>
+                <org.eventb.core.prHypAction name="REWRITE7" org.eventb.core.prHidden="p24" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p25"/>
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="generalized MP" org.eventb.core.prGoal="p26" org.eventb.core.prHyps="p22,p11,p14,p15,p16,p17">
+                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p27">
+                        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p27" org.eventb.core.prHyps="">
+                            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p28">
+                                <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p28" org.eventb.core.prHyps=""/>
+                            </org.eventb.core.prAnte>
+                        </org.eventb.core.prRule>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="ONE" org.eventb.core.type="Q01"/>
+        <org.eventb.core.prIdent name="X" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.prIdent name="Y" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.prIdent name="ZERO" org.eventb.core.type="Q01"/>
+        <org.eventb.core.prIdent name="credibility" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+        <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+        <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        <org.eventb.core.prIdent name="reputation" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="security" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="transparency" org.eventb.core.type="LV"/>
+        <org.eventb.core.prIdent name="web_design" org.eventb.core.type="LV"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="¬X=(∅ ⦂ ℙ(LV))"/>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="¬Y=(∅ ⦂ ℙ(LV))"/>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="low∈LT"/>
+        <org.eventb.core.prPred name="p18" org.eventb.core.predicate="credibility∈Y"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="MF=U → Q01">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(U×Q01))"/>
+            <org.eventb.core.prIdent name="U" org.eventb.core.type="ℙ(U)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p23" org.eventb.core.predicate="ONE∈Q01"/>
+        <org.eventb.core.prPred name="p24" org.eventb.core.predicate="RB={r⦂ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT)·∀x⦂ℙ(LV×LT),a⦂ℙ(ℙ(Q01×Q01×Q01)),b⦂LV×LT·x∈ℙ(LV × LT)∧a⊂AGGR∧b∈LV × LT⇒r=x ↦ a ↦ b∧(card(x)≥2⇔a≠(∅ ⦂ ℙ(ℙ(Q01×Q01×Q01)))) ∣ r}">
+            <org.eventb.core.prIdent name="AGGR" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="RB" org.eventb.core.type="ℙ(ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="MF={f⦂ℙ(U×Q01)·f∈U → Q01 ∣ f}">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(U×Q01))"/>
+            <org.eventb.core.prIdent name="U" org.eventb.core.type="ℙ(U)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p26" org.eventb.core.predicate="reputation∈X∧ZERO∈Q01∧low∈LT∧security∈X∧transparency∈X∧web_design∈X"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="X≠(∅ ⦂ ℙ(LV))∧Y≠(∅ ⦂ ℙ(LV))"/>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="reputation∈X"/>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="security∈X"/>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="web_design∈X"/>
+        <org.eventb.core.prPred name="p21" org.eventb.core.predicate="CONORMS=Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="security∈X∧transparency∈X∧web_design∈X∧reputation∈X∧credibility∈Y"/>
+        <org.eventb.core.prPred name="p28" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="medium∈LT"/>
+        <org.eventb.core.prPred name="p22" org.eventb.core.predicate="ZERO∈Q01"/>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="low∈LT∧medium∈LT∧high∈LT"/>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="transparency∈X"/>
+        <org.eventb.core.prPred name="p25" org.eventb.core.predicate="RB={r⦂ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT)·∀x⦂ℙ(LV×LT),a⦂ℙ(ℙ(Q01×Q01×Q01)),b⦂LV×LT·x∈ℙ(LV × LT)∧a⊂AGGR∧b∈LV × LT⇒r=x ↦ a ↦ b∧(card(x)≥2⇔¬a=(∅ ⦂ ℙ(ℙ(Q01×Q01×Q01)))) ∣ r}">
+            <org.eventb.core.prIdent name="AGGR" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="RB" org.eventb.core.type="ℙ(ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="ZERO∈Q01∧ONE∈Q01"/>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="reputation ↦ ZERO ↦ low∈X × Q01 × LT∧security ↦ ZERO ↦ low∈X × Q01 × LT∧transparency ↦ ZERO ↦ low∈X × Q01 × LT∧web_design ↦ ZERO ↦ low∈X × Q01 × LT"/>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="∀x⦂LV·x∈LV⇒(∃s⦂ℙ(LT)·s⊆LT∧s≠(∅ ⦂ ℙ(LT))∧(∀c⦂LT·c∈s⇒c∈lv_terms(x)))">
+            <org.eventb.core.prIdent name="lv_terms" org.eventb.core.type="ℙ(LV×ℙ(LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="∀x⦂LV·x∈LV⇒(∃s⦂ℙ(LT)·s⊆LT∧¬s=(∅ ⦂ ℙ(LT))∧(∀c⦂LT·c∈s⇒c∈lv_terms(x)))">
+            <org.eventb.core.prIdent name="lv_terms" org.eventb.core.type="ℙ(LV×ℙ(LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p19" org.eventb.core.predicate="TNORMS={f⦂ℙ(Q01×Q01×Q01)·f∈Q01 × Q01 → Q01 ∣ f}∧CONORMS={f⦂ℙ(Q01×Q01×Q01)·f∈Q01 × Q01 → Q01 ∣ f}">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p27" org.eventb.core.predicate="⊤∧⊤∧⊤∧⊤∧⊤∧⊤"/>
+        <org.eventb.core.prPred name="p20" org.eventb.core.predicate="TNORMS=Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="high∈LT"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL4"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL5:0"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="INITIALISATION/inv2/INV" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="" org.eventb.core.prSets="LT">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p1" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p2"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p3" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p4"/>
+                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p5" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p6,p7"/>
+                <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p8" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p9,p10"/>
+                <org.eventb.core.prHypAction name="REWRITE4" org.eventb.core.prHidden="p11" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p12"/>
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p23">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p13" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p14"/>
+                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p15" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p16"/>
+                        <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p17" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p18"/>
+                        <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p19" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
+                        <org.eventb.core.prHypAction name="REWRITE4" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p21"/>
+                        <org.eventb.core.prHypAction name="HIDE5" org.eventb.core.prHyps="p9"/>
+                        <org.eventb.core.prHypAction name="HIDE6" org.eventb.core.prHyps="p10"/>
+                        <org.eventb.core.prHypAction name="REWRITE7" org.eventb.core.prHidden="p12" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p22"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="generalized MP" org.eventb.core.prGoal="p23" org.eventb.core.prHyps="">
+                            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p23">
+                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p14" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p24"/>
+                                <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p23" org.eventb.core.prHyps="">
+                                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p30">
+                                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p16" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p25"/>
+                                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p18" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p26"/>
+                                        <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p20" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p27"/>
+                                        <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p21" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p28"/>
+                                        <org.eventb.core.prHypAction name="REWRITE4" org.eventb.core.prHidden="p22" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p29"/>
+                                        <org.eventb.core.prHypAction name="HIDE5" org.eventb.core.prHyps="p24"/>
+                                        <org.eventb.core.prRule name="r3" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p30" org.eventb.core.prHyps=""/>
+                                    </org.eventb.core.prAnte>
+                                </org.eventb.core.prRule>
+                            </org.eventb.core.prAnte>
+                        </org.eventb.core.prRule>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="HIGH'" org.eventb.core.type="LT"/>
+        <org.eventb.core.prIdent name="LOW'" org.eventb.core.type="LT"/>
+        <org.eventb.core.prIdent name="MEDIUM'" org.eventb.core.type="LT"/>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="∀f⦂ℙ(Q01×Q01×Q01),g⦂ℙ(Q01×Q01×Q01),x⦂Q01·f∈TNORMS∧g∈CONORMS∧x∈Q01⇒f(ONE ↦ x)=x∧g(ZERO ↦ x)=x">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="ONE" org.eventb.core.type="Q01"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="ZERO" org.eventb.core.type="Q01"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p20" org.eventb.core.predicate="∀r⦂ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT),x⦂ℙ(LV×LT),a⦂ℙ(ℙ(Q01×Q01×Q01)),y⦂LV×LT·⊤∧a⊂AGGR∧⊤∧r=x ↦ a ↦ y⇒finite(x)">
+            <org.eventb.core.prIdent name="AGGR" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="LV" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="MF=U → Q01">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(U×Q01))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="U" org.eventb.core.type="ℙ(U)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p19" org.eventb.core.predicate="∀r⦂ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT),x⦂ℙ(LV×LT),a⦂ℙ(ℙ(Q01×Q01×Q01)),y⦂LV×LT·x∈ℙ(LV × LT)∧a⊂AGGR∧y∈LV × LT∧r=x ↦ a ↦ y⇒finite(x)">
+            <org.eventb.core.prIdent name="AGGR" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="LV" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p29" org.eventb.core.predicate="RB={r⦂ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT)·∀x⦂ℙ(LV×LT),a⦂ℙ(ℙ(Q01×Q01×Q01)),y⦂LV×LT·a⊂AGGR⇒r=x ↦ a ↦ y∧(card(x)≥2⇔¬a=(∅ ⦂ ℙ(ℙ(Q01×Q01×Q01)))) ∣ r}">
+            <org.eventb.core.prIdent name="AGGR" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="LV" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="RB" org.eventb.core.type="ℙ(ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="ONE∈Q01">
+            <org.eventb.core.prIdent name="ONE" org.eventb.core.type="Q01"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="RB={r⦂ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT)·∀x⦂ℙ(LV×LT),a⦂ℙ(ℙ(Q01×Q01×Q01)),y⦂LV×LT·x∈ℙ(LV × LT)∧a⊂AGGR∧y∈LV × LT⇒r=x ↦ a ↦ y∧(card(x)≥2⇔a≠(∅ ⦂ ℙ(ℙ(Q01×Q01×Q01)))) ∣ r}">
+            <org.eventb.core.prIdent name="AGGR" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="LV" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="RB" org.eventb.core.type="ℙ(ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="MF={f⦂ℙ(U×Q01)·f∈U → Q01 ∣ f}">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(U×Q01))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="U" org.eventb.core.type="ℙ(U)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="LOW'∈LT∧MEDIUM'∈LT∧HIGH'∈LT"/>
+        <org.eventb.core.prPred name="p21" org.eventb.core.predicate="∀x⦂LV·⊤⇒(∃s⦂ℙ(LT)·⊤∧¬s=(∅ ⦂ ℙ(LT))∧(∀c⦂LT·c∈s⇒c∈lv_terms(x)))">
+            <org.eventb.core.prIdent name="LV" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="lv_terms" org.eventb.core.type="ℙ(LV×ℙ(LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p27" org.eventb.core.predicate="∀r⦂ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT),x⦂ℙ(LV×LT),a⦂ℙ(ℙ(Q01×Q01×Q01)),y⦂LV×LT·a⊂AGGR∧r=x ↦ a ↦ y⇒finite(x)">
+            <org.eventb.core.prIdent name="AGGR" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="LV" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="∀x⦂LT·x∈LT⇒(∃f⦂ℙ(U×Q01)·f∈MF∧f=mf_term(x))">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(U×Q01))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="U" org.eventb.core.type="ℙ(U)"/>
+            <org.eventb.core.prIdent name="mf_term" org.eventb.core.type="ℙ(LT×ℙ(U×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="∀f⦂ℙ(Q01×Q01×Q01)·f∈TNORMS∨f∈CONORMS⇒(∀a⦂Q01,b⦂Q01,c⦂Q01·a∈Q01∧b∈Q01∧c∈Q01⇒f(a ↦ b)=f(b ↦ a)∧f(a ↦ f(b ↦ c))=f(f(a ↦ b) ↦ c))">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p26" org.eventb.core.predicate="∀x⦂LT·∃f⦂ℙ(U×Q01)·f∈MF∧f=mf_term(x)">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(U×Q01))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="U" org.eventb.core.type="ℙ(U)"/>
+            <org.eventb.core.prIdent name="mf_term" org.eventb.core.type="ℙ(LT×ℙ(U×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="CONORMS=Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p18" org.eventb.core.predicate="∀x⦂LT·⊤⇒(∃f⦂ℙ(U×Q01)·f∈MF∧f=mf_term(x))">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(U×Q01))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="U" org.eventb.core.type="ℙ(U)"/>
+            <org.eventb.core.prIdent name="mf_term" org.eventb.core.type="ℙ(LT×ℙ(U×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p30" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="ZERO∈Q01">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="ZERO" org.eventb.core.type="Q01"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p28" org.eventb.core.predicate="∀x⦂LV·∃s⦂ℙ(LT)·¬s=(∅ ⦂ ℙ(LT))∧(∀c⦂LT·c∈s⇒c∈lv_terms(x))">
+            <org.eventb.core.prIdent name="LV" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="lv_terms" org.eventb.core.type="ℙ(LV×ℙ(LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="RB={r⦂ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT)·∀x⦂ℙ(LV×LT),a⦂ℙ(ℙ(Q01×Q01×Q01)),y⦂LV×LT·x∈ℙ(LV × LT)∧a⊂AGGR∧y∈LV × LT⇒r=x ↦ a ↦ y∧(card(x)≥2⇔¬a=(∅ ⦂ ℙ(ℙ(Q01×Q01×Q01)))) ∣ r}">
+            <org.eventb.core.prIdent name="AGGR" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="LV" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="RB" org.eventb.core.type="ℙ(ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="∀f⦂ℙ(Q01×Q01×Q01),g⦂ℙ(Q01×Q01×Q01),x⦂Q01·f∈TNORMS∧g∈CONORMS∧⊤⇒f(ONE ↦ x)=x∧g(ZERO ↦ x)=x">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="ONE" org.eventb.core.type="Q01"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="ZERO" org.eventb.core.type="Q01"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="ZERO∈Q01∧ONE∈Q01">
+            <org.eventb.core.prIdent name="ONE" org.eventb.core.type="Q01"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="ZERO" org.eventb.core.type="Q01"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p24" org.eventb.core.predicate="∀f⦂ℙ(Q01×Q01×Q01)·f∈TNORMS∨f∈CONORMS⇒(∀a⦂Q01,b⦂Q01,c⦂Q01·⊥⇒f(a ↦ b)=f(b ↦ a)∧f(a ↦ f(b ↦ c))=f(f(a ↦ b) ↦ c))">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="∀x⦂LV·x∈LV⇒(∃s⦂ℙ(LT)·s⊆LT∧s≠(∅ ⦂ ℙ(LT))∧(∀c⦂LT·c∈s⇒c∈lv_terms(x)))">
+            <org.eventb.core.prIdent name="LV" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="lv_terms" org.eventb.core.type="ℙ(LV×ℙ(LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="∀f⦂ℙ(Q01×Q01×Q01)·f∈TNORMS∨f∈CONORMS⇒(∀a⦂Q01,b⦂Q01,c⦂Q01·⊤∧⊤∧⊤⇒f(a ↦ b)=f(b ↦ a)∧f(a ↦ f(b ↦ c))=f(f(a ↦ b) ↦ c))">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p23" org.eventb.core.predicate="⊤∧⊤∧⊤"/>
+        <org.eventb.core.prPred name="p25" org.eventb.core.predicate="∀f⦂ℙ(Q01×Q01×Q01),g⦂ℙ(Q01×Q01×Q01),x⦂Q01·f∈TNORMS∧g∈CONORMS⇒f(ONE ↦ x)=x∧g(ZERO ↦ x)=x">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="ONE" org.eventb.core.type="Q01"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="ZERO" org.eventb.core.type="Q01"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="∀x⦂LV·x∈LV⇒(∃s⦂ℙ(LT)·s⊆LT∧¬s=(∅ ⦂ ℙ(LT))∧(∀c⦂LT·c∈s⇒c∈lv_terms(x)))">
+            <org.eventb.core.prIdent name="LV" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="lv_terms" org.eventb.core.type="ℙ(LV×ℙ(LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="TNORMS={f⦂ℙ(Q01×Q01×Q01)·f∈Q01 × Q01 → Q01 ∣ f}∧CONORMS={f⦂ℙ(Q01×Q01×Q01)·f∈Q01 × Q01 → Q01 ∣ f}">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="TNORMS=Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p22" org.eventb.core.predicate="RB={r⦂ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT)·∀x⦂ℙ(LV×LT),a⦂ℙ(ℙ(Q01×Q01×Q01)),y⦂LV×LT·⊤∧a⊂AGGR∧⊤⇒r=x ↦ a ↦ y∧(card(x)≥2⇔¬a=(∅ ⦂ ℙ(ℙ(Q01×Q01×Q01)))) ∣ r}">
+            <org.eventb.core.prIdent name="AGGR" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="LV" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+            <org.eventb.core.prIdent name="RB" org.eventb.core.type="ℙ(ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r3" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL4"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL5:0"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="INITIALISATION/inv3/INV" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="" org.eventb.core.prSets="LT,LV,Q01">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p23">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p1" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p2"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p3" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p4"/>
+                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p5" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p6"/>
+                <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p7" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p8"/>
+                <org.eventb.core.prHypAction name="REWRITE4" org.eventb.core.prHidden="p9" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p10"/>
+                <org.eventb.core.prHypAction name="REWRITE5" org.eventb.core.prHidden="p11" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p12,p13,p14"/>
+                <org.eventb.core.prHypAction name="REWRITE6" org.eventb.core.prHidden="p15" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p16,p17"/>
+                <org.eventb.core.prHypAction name="REWRITE7" org.eventb.core.prHidden="p18" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p19,p20"/>
+                <org.eventb.core.prHypAction name="REWRITE8" org.eventb.core.prHidden="p21" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p22"/>
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p23" org.eventb.core.prHyps=""/>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="RB" org.eventb.core.type="ℙ(ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT))"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="X≠(∅ ⦂ ℙ(LV))">
+            <org.eventb.core.prIdent name="X" org.eventb.core.type="ℙ(LV)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="¬X=(∅ ⦂ ℙ(LV))">
+            <org.eventb.core.prIdent name="X" org.eventb.core.type="ℙ(LV)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p23" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="low∈LT">
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="medium∈LT">
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p19" org.eventb.core.predicate="ZERO∈Q01">
+            <org.eventb.core.prIdent name="ZERO" org.eventb.core.type="Q01"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="MF=U → Q01">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(U×Q01))"/>
+            <org.eventb.core.prIdent name="U" org.eventb.core.type="ℙ(U)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="low∈LT∧medium∈LT∧high∈LT">
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="low" org.eventb.core.type="LT"/>
+            <org.eventb.core.prIdent name="medium" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p20" org.eventb.core.predicate="ONE∈Q01">
+            <org.eventb.core.prIdent name="ONE" org.eventb.core.type="Q01"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p21" org.eventb.core.predicate="RB={r⦂ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT)·∀x⦂ℙ(LV×LT),a⦂ℙ(ℙ(Q01×Q01×Q01)),b⦂LV×LT·x∈ℙ(LV × LT)∧a⊂AGGR∧b∈LV × LT⇒r=x ↦ a ↦ b∧(card(x)≥2⇔a≠(∅ ⦂ ℙ(ℙ(Q01×Q01×Q01)))) ∣ r}">
+            <org.eventb.core.prIdent name="AGGR" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="MF={f⦂ℙ(U×Q01)·f∈U → Q01 ∣ f}">
+            <org.eventb.core.prIdent name="MF" org.eventb.core.type="ℙ(ℙ(U×Q01))"/>
+            <org.eventb.core.prIdent name="U" org.eventb.core.type="ℙ(U)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p22" org.eventb.core.predicate="RB={r⦂ℙ(LV×LT)×ℙ(ℙ(Q01×Q01×Q01))×(LV×LT)·∀x⦂ℙ(LV×LT),a⦂ℙ(ℙ(Q01×Q01×Q01)),b⦂LV×LT·x∈ℙ(LV × LT)∧a⊂AGGR∧b∈LV × LT⇒r=x ↦ a ↦ b∧(card(x)≥2⇔¬a=(∅ ⦂ ℙ(ℙ(Q01×Q01×Q01)))) ∣ r}">
+            <org.eventb.core.prIdent name="AGGR" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p18" org.eventb.core.predicate="ZERO∈Q01∧ONE∈Q01">
+            <org.eventb.core.prIdent name="ONE" org.eventb.core.type="Q01"/>
+            <org.eventb.core.prIdent name="ZERO" org.eventb.core.type="Q01"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="RB⊆RB"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="∀x⦂LV·x∈LV⇒(∃s⦂ℙ(LT)·s⊆LT∧s≠(∅ ⦂ ℙ(LT))∧(∀c⦂LT·c∈s⇒c∈lv_terms(x)))">
+            <org.eventb.core.prIdent name="lv_terms" org.eventb.core.type="ℙ(LV×ℙ(LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="y∉X">
+            <org.eventb.core.prIdent name="X" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="y" org.eventb.core.type="LV"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="¬y∈X">
+            <org.eventb.core.prIdent name="X" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="y" org.eventb.core.type="LV"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="CONORMS=Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="∀x⦂LV·x∈LV⇒(∃s⦂ℙ(LT)·s⊆LT∧¬s=(∅ ⦂ ℙ(LT))∧(∀c⦂LT·c∈s⇒c∈lv_terms(x)))">
+            <org.eventb.core.prIdent name="lv_terms" org.eventb.core.type="ℙ(LV×ℙ(LT))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="LV={x⦂LV·x∈X∨x=y ∣ x}">
+            <org.eventb.core.prIdent name="X" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="y" org.eventb.core.type="LV"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="TNORMS={f⦂ℙ(Q01×Q01×Q01)·f∈Q01 × Q01 → Q01 ∣ f}∧CONORMS={f⦂ℙ(Q01×Q01×Q01)·f∈Q01 × Q01 → Q01 ∣ f}">
+            <org.eventb.core.prIdent name="CONORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="TNORMS=Q01 × Q01 → Q01">
+            <org.eventb.core.prIdent name="TNORMS" org.eventb.core.type="ℙ(ℙ(Q01×Q01×Q01))"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="LV={x⦂LV·x∈X∨x∈{y} ∣ x}">
+            <org.eventb.core.prIdent name="X" org.eventb.core.type="ℙ(LV)"/>
+            <org.eventb.core.prIdent name="y" org.eventb.core.type="LV"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="high∈LT">
+            <org.eventb.core.prIdent name="high" org.eventb.core.type="LT"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL5:0"/>
+    </org.eventb.core.prProof>
+</org.eventb.core.prFile>

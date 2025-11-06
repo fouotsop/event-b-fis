@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.poFile org.eventb.core.poStamp="0">
+    <org.eventb.core.poPredicateSet name="ABSHYP" org.eventb.core.poStamp="0">
+        <org.eventb.core.poIdentifier name="U" org.eventb.core.type="ℙ(U)"/>
+        <org.eventb.core.poIdentifier name="LT" org.eventb.core.type="ℙ(LT)"/>
+        <org.eventb.core.poIdentifier name="LV" org.eventb.core.type="ℙ(LV)"/>
+        <org.eventb.core.poIdentifier name="Q01" org.eventb.core.type="ℙ(Q01)"/>
+    </org.eventb.core.poPredicateSet>
+</org.eventb.core.poFile>
